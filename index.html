@@ -245,16 +245,24 @@
       <div class="settings-row">
         <p id="installHint" class="hint"></p>
         <p id="pushStatus" class="hint" aria-live="polite"></p>
+        <p id="commentStatus" class="hint" aria-live="polite" hidden></p>
       </div>
     </section>
   </main>
 
   <script>
+    const isolatedPreview = location.hostname.endsWith(".pages.dev")
+      || location.hostname === "localhost"
+      || location.hostname === "127.0.0.1";
     window.__CONFIG__ = {
+      APP_ENV: isolatedPreview ? "cloudflare-preview" : "github-pages",
+      ENABLE_REMOTE_API: !isolatedPreview,
+      ENABLE_PUSH: !isolatedPreview,
+      ENABLE_SHARED_COMMENTS: false,
       WORKER_ORIGIN: "https://seishotsudoku-push.teruntyo.workers.dev",
       VAPID_PUBLIC_KEY: "BP51V69QOr3LWj2YhzcVO05ojPb9R_VRiMcNciBxPkOXbBtsYZMuJOxgrpVcr755ixYsWK5hVDJLXSgYpTWfM_I"
     };
   </script>
-  <script type="module" src="./app.js?v=23"></script>
+  <script type="module" src="./app.js?v=24"></script>
 </body>
 </html>

@@ -1,9 +1,12 @@
-const CACHE_NAME = "seishotsudoku-pwa-v23-past-readings";
+import { cacheAssetsIndividually, resolveNotificationUrl } from "./sw-utils.js?v=24";
+
+const CACHE_NAME = "seishotsudoku-pwa-v24-isolated-pages";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
-  "./app.js?v=23",
+  "./app.js?v=24",
   "./app-core.js?v=23",
+  "./sw-utils.js?v=24",
   "./manifest.webmanifest",
   "./data/readings-plan.json",
   "./data/announcements-2026.json",
@@ -15,7 +18,7 @@ const PRECACHE_ASSETS = [
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE_ASSETS))
+      .then((cache) => cacheAssetsIndividually(cache, PRECACHE_ASSETS))
       .then(() => self.skipWaiting())
   );
 });
@@ -73,7 +76,7 @@ self.addEventListener("push", (event) => {
 
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
-  const target = new URL(event.notification.data?.url || "./", self.location.origin).href;
+  const target = resolveNotificationUrl(event.notification.data?.url, self.registration.scope);
   event.waitUntil(
     clients.matchAll({ type: "window", includeUncontrolled: true }).then((windows) => {
       const existing = windows.find((client) => client.url === target);

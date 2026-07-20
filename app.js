@@ -11,6 +11,8 @@ import {
 const config = window.__CONFIG__ ?? {};
 const API_BASE = String(config.WORKER_ORIGIN ?? "").replace(/\/+$/, "") || location.origin;
 const VAPID_PUBLIC_KEY = config.VAPID_PUBLIC_KEY ?? "";
+const ENABLE_REMOTE_API = config.ENABLE_REMOTE_API === true;
+const ENABLE_PUSH = config.ENABLE_PUSH === true && ENABLE_REMOTE_API;
 const displayDate = resolveDisplayDate(location.search);
 const readKey = `read:${displayDate.ymd}`;
 const likeKey = `like:${displayDate.ymd}`;
@@ -31,6 +33,7 @@ const elements = {
   installHint: document.querySelector("#installHint"),
   pushButton: document.querySelector("#btnPush"),
   pushStatus: document.querySelector("#pushStatus"),
+  commentStatus: document.querySelector("#commentStatus"),
   filterUnreadButton: document.querySelector("#btnFilterUnread"),
   filterAllButton: document.querySelector("#btnFilterAll"),
   historyStatus: document.querySelector("#historyStatus"),
@@ -63,7 +66,7 @@ async function init() {
     renderVerifiedReading(reading, announcement);
     pastReadings = buildPastReadings(planDocument.plan, displayDate);
     renderHistory();
-    void loadWorkerInBackground();
+    if (ENABLE_REMOTE_API) void loadWorkerInBackground();
   } catch (error) {
     showStaticDataError(error);
     elements.historyStatus.textContent = `${error.message} 過去の読書計画を表示できませんでした。`;
@@ -271,10 +274,11 @@ function updateLocalButtons() {
 }
 
 function renderLikeCount() {
-  elements.likeCount.textContent = `共有いいね ${localLikeCount}件`;
+  elements.likeCount.textContent = ENABLE_REMOTE_API ? `共有いいね ${localLikeCount}件` : "いいねはこの端末に保存されます";
 }
 
 async function syncLikeInBackground(ymd, liked) {
+  if (!ENABLE_REMOTE_API) return;
   try {
     const response = await fetch(`${API_BASE}/like`, {
       method: "POST",
@@ -337,6 +341,12 @@ function isIOS() {
 }
 
 function updateInstallUi() {
+  if (!ENABLE_PUSH) {
+    elements.pushButton.hidden = true;
+    elements.pushStatus.textContent = "Push通知は準備中です。";
+    elements.commentStatus.hidden = false;
+    elements.commentStatus.textContent = "共有コメントは準備中です。";
+  }
   if (isStandalone()) {
     elements.installButton.hidden = true;
     elements.installHint.textContent = "ホーム画面アプリとして起動しています。";
@@ -360,6 +370,10 @@ async function promptInstall() {
 }
 
 async function enablePush() {
+  if (!ENABLE_PUSH) {
+    elements.pushStatus.textContent = "Push通知は準備中です。";
+    return;
+  }
   if (!("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) {
     elements.pushStatus.textContent = "この環境は通知に対応していません。";
     return;
@@ -393,7 +407,7 @@ async function enablePush() {
 
 function registerServiceWorker() {
   if (!("serviceWorker" in navigator)) return Promise.resolve(null);
-  return navigator.serviceWorker.register("./sw.js");
+  return navigator.serviceWorker.register("./sw.js", { type: "module" });
 }
 
 function urlBase64ToUint8Array(value) {
