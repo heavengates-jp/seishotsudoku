@@ -1,23 +1,56 @@
-const CACHE_NAME = "seishotsudoku-pwa-v20";
-const ASSETS = ["./", "./index.html", "./app.js", "./manifest.webmanifest", "./data/readings.json"];
+const CACHE_NAME = "seishotsudoku-pwa-v23-past-readings";
+const PRECACHE_ASSETS = [
+  "./",
+  "./index.html",
+  "./app.js?v=23",
+  "./app-core.js?v=23",
+  "./manifest.webmanifest",
+  "./data/readings-plan.json",
+  "./data/announcements-2026.json",
+  "./icons/icon-192.png",
+  "./icons/icon-512.png",
+  "./icons/apple-touch-icon.png"
+];
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
+  event.waitUntil(
+    caches.open(CACHE_NAME)
+      .then((cache) => cache.addAll(PRECACHE_ASSETS))
+      .then(() => self.skipWaiting())
+  );
 });
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))))
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))))
+      .then(() => self.clients.claim())
   );
-  self.clients.claim();
 });
 
 self.addEventListener("fetch", (event) => {
-  const req = event.request;
-  if (req.method !== "GET") return;
+  const request = event.request;
+  if (request.method !== "GET") return;
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+
+  if (request.mode === "navigate") {
+    event.respondWith(
+      fetch(request).catch(() => caches.match("./index.html").then((response) => response ?? caches.match("./")))
+    );
+    return;
+  }
+
   event.respondWith(
-    caches.match(req).then((cached) => cached || fetch(req).catch(() => cached))
+    caches.match(request).then((cached) => {
+      if (cached) return cached;
+      return fetch(request).then((response) => {
+        if (!response || response.status !== 200 || response.type !== "basic") return response;
+        const copy = response.clone();
+        void caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+        return response;
+      });
+    })
   );
 });
 
@@ -26,29 +59,25 @@ self.addEventListener("push", (event) => {
   try {
     data = event.data ? event.data.json() : {};
   } catch {
-    data = { title: "聖書通読", body: event.data ? event.data.text() : "" };
+    data = { body: event.data ? event.data.text() : "" };
   }
-  const title = data.title || "聖書通読";
-  const body = data.body || "";
-  const url = data.url || "./";
   event.waitUntil(
-    self.registration.showNotification(title, {
-      body,
+    self.registration.showNotification(data.title || "Heaven Gates 聖書通読", {
+      body: data.body || "今日のみことばを確認しましょう。",
       icon: "./icons/icon-192.png",
-      data: { url },
       badge: "./icons/icon-192.png",
+      data: { url: data.url || "./" }
     })
   );
 });
 
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
-  const url = event.notification.data?.url || "./";
+  const target = new URL(event.notification.data?.url || "./", self.location.origin).href;
   event.waitUntil(
-    clients.matchAll({ type: "window", includeUncontrolled: true }).then((clis) => {
-      const open = clis.find((c) => c.url === url);
-      if (open) return open.focus();
-      return clients.openWindow(url);
+    clients.matchAll({ type: "window", includeUncontrolled: true }).then((windows) => {
+      const existing = windows.find((client) => client.url === target);
+      return existing ? existing.focus() : clients.openWindow(target);
     })
   );
 });
