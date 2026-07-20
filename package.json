@@ -1,0 +1,13 @@
+{
+  "name": "seishotsudoku-data-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import:readings": "node scripts/import-readings.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "read-excel-file": "9.3.3"
+  }
+}

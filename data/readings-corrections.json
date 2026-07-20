@@ -1,0 +1,121 @@
+{
+  "sourceVersion": "20260706",
+  "corrections": [
+    {
+      "id": "2026-02-28-leap-year-rule",
+      "date": "2026-02-28",
+      "field": "reading-plan",
+      "operation": "leap-year-rule",
+      "before": {
+        "passage": "民数記11-13",
+        "url": "https://www.bible.com/bible/83/NUM.11.JCB"
+      },
+      "after": {
+        "nonLeapYear": "2/28 民数記11-13",
+        "leapYear": "2/28 民数記11-12、2/29 民数記13"
+      },
+      "reason": "元Excelは非閏年の正本として保持し、閏年だけアプリ側で分割する。",
+      "resolvesWarnings": ["leap_year_source_review"]
+    },
+    {
+      "id": "2026-04-14-reading-url",
+      "date": "2026-04-14",
+      "field": "url",
+      "operation": "replace-url",
+      "before": "https://bible.com/bible/83/1sa.24.JCB",
+      "after": "https://bible.com/bible/83/1sa.21.JCB",
+      "reason": "聖書箇所「Ⅰサムエル21-24」の開始章に合わせる。",
+      "resolvesWarnings": ["passage_url_mismatch"]
+    },
+    {
+      "id": "2026-04-18-remove-good-friday-text",
+      "date": "2026-04-18",
+      "field": "url",
+      "operation": "remove-url-line",
+      "before": "本日は受難日です。",
+      "after": "",
+      "reason": "2026年の受難日は4月3日のため、4月18日のURL列とコメントから除外する。",
+      "resolvesWarnings": ["url_text_mixed:本日は受難日です。"]
+    },
+    {
+      "id": "2026-04-18-remove-url-label",
+      "date": "2026-04-18",
+      "field": "url",
+      "operation": "remove-url-line",
+      "before": "URL",
+      "after": "",
+      "reason": "URL列に混入した見出し文字列であり、配信データには不要。",
+      "resolvesWarnings": ["url_text_mixed:URL"]
+    },
+    {
+      "id": "2026-04-20-remove-easter-text",
+      "date": "2026-04-20",
+      "field": "url",
+      "operation": "remove-url-line",
+      "before": "復活祭を祝福します！",
+      "after": "",
+      "reason": "2026年の復活祭は4月5日のため、4月20日のURL列とコメントから除外する。",
+      "resolvesWarnings": ["url_text_mixed:復活祭を祝福します！"]
+    },
+    {
+      "id": "2026-08-28-url-suffix",
+      "date": "2026-08-28",
+      "field": "url",
+      "operation": "replace-url",
+      "before": "https://www.bible.com/bible/83/EZK.5.JCBB",
+      "after": "https://www.bible.com/bible/83/EZK.5.JCB",
+      "reason": "Bible.com URL末尾の余分なBを除去する。",
+      "resolvesWarnings": ["suspicious_bible_url", "suspicious_url_suffix"]
+    },
+    {
+      "id": "2026-09-12-move-announcement",
+      "date": "2026-09-12",
+      "field": "url-and-announcement",
+      "operation": "move-url-line-to-announcement",
+      "before": "ローシュ・ハッシャーナー　ユダヤ歴5787年",
+      "after": "ローシュ・ハッシャーナー　ユダヤ歴5787年",
+      "reason": "URLではなく2026年固有の行事案内として保存する。",
+      "resolvesWarnings": ["url_text_mixed:ローシュ・ハッシャーナー　ユダヤ歴5787年"]
+    },
+    {
+      "id": "2026-09-22-url-suffix",
+      "date": "2026-09-22",
+      "field": "url",
+      "operation": "replace-url",
+      "before": "https://www.bible.com/bible/83/ZEC.8.JCBB",
+      "after": "https://www.bible.com/bible/83/ZEC.8.JCB",
+      "reason": "Bible.com URL末尾の余分なBを除去する。",
+      "resolvesWarnings": ["suspicious_bible_url", "suspicious_url_suffix"]
+    },
+    {
+      "id": "2026-10-03-reading-url",
+      "date": "2026-10-03",
+      "field": "url",
+      "operation": "replace-url",
+      "before": "https://www.bible.com/bible/83/LUK.2.59.JCB",
+      "after": "https://www.bible.com/bible/83/LUK.2.39.JCB",
+      "reason": "聖書箇所「ルカ2：39-52」の開始節に合わせる。",
+      "resolvesWarnings": ["passage_url_mismatch"]
+    },
+    {
+      "id": "2026-11-21-reading-url",
+      "date": "2026-11-21",
+      "field": "url",
+      "operation": "replace-url",
+      "before": "https://www.bible.com/bible/83/ACT.11.JCB",
+      "after": "https://www.bible.com/bible/83/ACT.13.JCB",
+      "reason": "聖書箇所「使徒13-14」の開始章に合わせる。",
+      "resolvesWarnings": ["passage_url_mismatch"]
+    },
+    {
+      "id": "2026-12-31-move-announcement",
+      "date": "2026-12-31",
+      "field": "url-and-announcement",
+      "operation": "move-url-line-to-announcement",
+      "before": "今夜は、カウントダウン祈祷会です",
+      "after": "今夜は、カウントダウン祈祷会です",
+      "reason": "URLではなく2026年固有の行事案内として保存する。",
+      "resolvesWarnings": ["url_text_mixed:今夜は、カウントダウン祈祷会です"]
+    }
+  ]
+}
