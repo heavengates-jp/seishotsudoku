@@ -61,7 +61,7 @@ test("高速表示版は年替わり削除を持たず、新JSONをprecacheす�
   assert.equal(workerSource.includes("./data/readings-plan.json"), true);
   assert.equal(workerSource.includes("./data/announcements-2026.json"), true);
   assert.equal(workerSource.includes("self.skipWaiting()"), true);
-  assert.equal(appSource.includes('from "./app-core.js?v=23"'), true);
+  assert.equal(appSource.includes('from "./app-core.js?v=26"'), true);
   assert.equal(workerSource.includes("cache.addAll"), false);
   assert.equal(workerSource.includes("self.registration.scope"), true);
 });

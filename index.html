@@ -257,20 +257,20 @@
     </section>
   </main>
 
+  <script src="./public-config.js?v=26"></script>
   <script>
-    const isolatedPreview = location.hostname.endsWith(".pages.dev")
-      || location.hostname === "localhost"
-      || location.hostname === "127.0.0.1";
+    const isCloudflarePages = location.hostname === "seishotsudoku-next.pages.dev";
+    const pushPublicConfig = isCloudflarePages ? window.__PUSH_PUBLIC_CONFIG__ ?? {} : {};
     window.__CONFIG__ = {
-      APP_ENV: isolatedPreview ? "cloudflare-preview" : "github-pages",
-      ENABLE_REMOTE_API: !isolatedPreview,
-      ENABLE_PUSH: true,
+      APP_ENV: isCloudflarePages ? "cloudflare-pages" : "isolated-static",
+      ENABLE_REMOTE_API: false,
+      ENABLE_PUSH: isCloudflarePages,
       ENABLE_SHARED_COMMENTS: false,
-      WORKER_ORIGIN: "https://seishotsudoku-push.teruntyo.workers.dev",
-      PUSH_WORKER_ORIGIN: isolatedPreview ? "" : "https://seishotsudoku-push.teruntyo.workers.dev",
-      VAPID_PUBLIC_KEY: isolatedPreview ? "" : "BP51V69QOr3LWj2YhzcVO05ojPb9R_VRiMcNciBxPkOXbBtsYZMuJOxgrpVcr755ixYsWK5hVDJLXSgYpTWfM_I"
+      WORKER_ORIGIN: "",
+      PUSH_WORKER_ORIGIN: pushPublicConfig.PUSH_WORKER_ORIGIN ?? "",
+      VAPID_PUBLIC_KEY: pushPublicConfig.VAPID_PUBLIC_KEY ?? ""
     };
   </script>
-  <script type="module" src="./app.js?v=25"></script>
+  <script type="module" src="./app.js?v=26"></script>
 </body>
 </html>

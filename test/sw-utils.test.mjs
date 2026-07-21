@@ -43,14 +43,47 @@ test("precacheの一部失敗でも処理を完了し、成功分を保持する
   assert.equal(warnings.length, 1);
 });
 
-test("Cloudflare隔離設定は本番Worker書込を無効化する", async () => {
+test("Pages専用Push設定は対象ホストだけで有効になる", async () => {
   const { readFile } = await import("node:fs/promises");
+  const { runInNewContext } = await import("node:vm");
   const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
   const app = await readFile(new URL("../app.js", import.meta.url), "utf8");
-  assert.match(html, /location\.hostname\.endsWith\("\.pages\.dev"\)/);
-  assert.match(html, /ENABLE_REMOTE_API: !isolatedPreview/);
-  assert.match(html, /PUSH_WORKER_ORIGIN: isolatedPreview \? ""/);
-  assert.match(html, /VAPID_PUBLIC_KEY: isolatedPreview \? ""/);
+  const publicConfigSource = await readFile(new URL("../public-config.js", import.meta.url), "utf8");
+  const configSource = html.match(/<script>\s*(const isCloudflarePages[\s\S]*?)<\/script>/)?.[1];
+  assert.ok(configSource);
+
+  const publicContext = { window: {} };
+  runInNewContext(publicConfigSource, publicContext);
+  const configFor = (hostname) => {
+    const context = { location: { hostname }, window: { __PUSH_PUBLIC_CONFIG__: publicContext.window.__PUSH_PUBLIC_CONFIG__ } };
+    runInNewContext(configSource, context);
+    return context.window.__CONFIG__;
+  };
+
+  const pages = configFor("seishotsudoku-next.pages.dev");
+  assert.equal(pages.ENABLE_PUSH, true);
+  assert.equal(pages.PUSH_WORKER_ORIGIN, "https://seishotsudoku-next-api.yoshisan-teru.workers.dev");
+  assert.equal(pages.ENABLE_REMOTE_API, false);
+  for (const hostname of ["heavengates-jp.github.io", "localhost", "127.0.0.1", "preview.pages.dev"]) {
+    const isolated = configFor(hostname);
+    assert.equal(isolated.ENABLE_PUSH, false);
+    assert.equal(isolated.PUSH_WORKER_ORIGIN, "");
+    assert.equal(isolated.VAPID_PUBLIC_KEY, "");
+  }
+  assert.doesNotMatch(`${html}\n${publicConfigSource}`, /seishotsudoku-push\.teruntyo\.workers\.dev/);
   assert.match(app, /if \(ENABLE_REMOTE_API\) void loadWorkerInBackground\(\)/);
   assert.match(app, /if \(!ENABLE_REMOTE_API\) return/);
+});
+
+test("v26をprecacheし、activationでv25を含む旧キャッシュを削除する", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
+  const worker = await readFile(new URL("../sw.js", import.meta.url), "utf8");
+  assert.match(html, /\.\/public-config\.js\?v=26/);
+  assert.match(html, /\.\/app\.js\?v=26/);
+  assert.match(worker, /seishotsudoku-pwa-v26-pages-push/);
+  assert.match(worker, /\.\/public-config\.js\?v=26/);
+  assert.match(worker, /\.\/app-core\.js\?v=26/);
+  assert.match(worker, /keys\.filter\(\(key\) => key !== CACHE_NAME\)/);
+  assert.doesNotMatch(worker, /seishotsudoku-pwa-v25-next-push-ui/);
 });

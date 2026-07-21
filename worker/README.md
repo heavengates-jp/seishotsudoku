@@ -8,8 +8,8 @@
 - D1: `seishotsudoku-next-db`
 - Pages許可Origin: `https://seishotsudoku-next.pages.dev`
 - D1 binding: `DB`
-- Secret: `VAPID_PRIVATE_KEY`（新規鍵。Gitへ保存しない）
-- Variables: `VAPID_PUBLIC_KEY`, `VAPID_SUBJECT`, `PAGES_ORIGIN`
+- Secrets: `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`（Gitへ保存しない）
+- Variables: `VAPID_PUBLIC_KEY`, `PAGES_ORIGIN`
 
 ## デプロイ前に必要な設定
 
@@ -19,7 +19,7 @@
 2. 新しいVAPID鍵ペアを安全な端末上で生成する。既存鍵は流用しない。
 3. 公開鍵だけを`wrangler.toml`とCloudflare Pages版の`VAPID_PUBLIC_KEY`へ設定する。
 4. 秘密鍵は標準出力、ログ、ファイルへ残さず、`wrangler secret put VAPID_PRIVATE_KEY`でWorker Secretへ登録する。
-5. `VAPID_SUBJECT`の連絡先を設定する。
+5. `VAPID_SUBJECT`は個人情報を公開リポジトリへ残さず、Worker Secretへ登録する。
 6. migrationを新規D1へ適用する。
 7. Worker URL確定後、Cloudflare Pages版の`PUSH_WORKER_ORIGIN`へ設定する。
 8. `npm test`と`npm run worker:check`を再実行してからデプロイする。

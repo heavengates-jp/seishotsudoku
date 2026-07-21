@@ -142,11 +142,21 @@ test("404/410になった購読を無効化する", async () => {
   assert.equal(repository.subscriptions.get(validSubscription.endpoint).active, false);
 });
 
-test("Cloudflare版は既存本番Workerへ通信せず、新Push設定が空なら要求しない", async () => {
+test("通知許可はボタン操作時だけ要求し、秘密値や個人メールを公開設定へ含めない", async () => {
   const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
   const app = await readFile(new URL("../app.js", import.meta.url), "utf8");
-  assert.match(html, /PUSH_WORKER_ORIGIN: isolatedPreview \? ""/);
-  assert.match(html, /VAPID_PUBLIC_KEY: isolatedPreview \? ""/);
+  const publicConfig = await readFile(new URL("../public-config.js", import.meta.url), "utf8");
+  const wrangler = await readFile(new URL("../worker/wrangler.toml", import.meta.url), "utf8");
+  assert.match(html, /ENABLE_PUSH: isCloudflarePages/);
+  assert.match(publicConfig, /seishotsudoku-next-api\.yoshisan-teru\.workers\.dev/);
+  assert.doesNotMatch(`${html}\n${app}\n${publicConfig}`, /seishotsudoku-push\.teruntyo\.workers\.dev/);
+  assert.doesNotMatch(`${html}\n${app}\n${publicConfig}\n${wrangler}`, /VAPID_PRIVATE_KEY\s*=/);
+  assert.doesNotMatch(wrangler, /@gmail\.com/);
+  assert.match(wrangler, /required = \["VAPID_PRIVATE_KEY", "VAPID_SUBJECT"\]/);
+  assert.match(wrangler, /crons = \[\]/);
   assert.match(app, /const ENABLE_PUSH = config\.ENABLE_PUSH === true && Boolean\(PUSH_API_BASE\) && Boolean\(VAPID_PUBLIC_KEY\)/);
   assert.match(app, /fetch\(`\$\{PUSH_API_BASE\}\/subscribe`/);
+  assert.equal((app.match(/Notification\.requestPermission\(\)/g) ?? []).length, 1);
+  assert.match(app, /async function togglePush\(\)[\s\S]*Notification\.requestPermission\(\)/);
+  assert.doesNotMatch(app.match(/async function init\(\)[\s\S]*?\n}/)?.[0] ?? "", /requestPermission/);
 });

@@ -6,7 +6,7 @@ import {
   getReadingForDate,
   passageLabels,
   resolveDisplayDate,
-} from "./app-core.js?v=23";
+} from "./app-core.js?v=26";
 
 const config = window.__CONFIG__ ?? {};
 const API_BASE = String(config.WORKER_ORIGIN ?? "").replace(/\/+$/, "") || location.origin;

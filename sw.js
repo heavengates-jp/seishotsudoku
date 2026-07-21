@@ -1,12 +1,13 @@
-import { cacheAssetsIndividually, resolveNotificationUrl } from "./sw-utils.js?v=24";
+import { cacheAssetsIndividually, resolveNotificationUrl } from "./sw-utils.js?v=26";
 
-const CACHE_NAME = "seishotsudoku-pwa-v25-next-push-ui";
+const CACHE_NAME = "seishotsudoku-pwa-v26-pages-push";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
-  "./app.js?v=25",
-  "./app-core.js?v=23",
-  "./sw-utils.js?v=24",
+  "./public-config.js?v=26",
+  "./app.js?v=26",
+  "./app-core.js?v=26",
+  "./sw-utils.js?v=26",
   "./manifest.webmanifest",
   "./data/readings-plan.json",
   "./data/announcements-2026.json",
