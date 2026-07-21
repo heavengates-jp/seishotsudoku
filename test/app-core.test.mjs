@@ -66,6 +66,11 @@ test("高速表示版は年替わり削除を持たず、新JSONをprecacheす�
   assert.equal(workerSource.includes("self.registration.scope"), true);
 });
 
+test("iOSではアプリをインストールボタンを表示しない", () => {
+  const appSource = fs.readFileSync(new URL("../app.js", import.meta.url), "utf8");
+  assert.equal(appSource.includes("elements.installButton.hidden = ios;"), true);
+});
+
 test("2026-07-21の過去一覧は1月1日から7月20日までを新しい順で返す", () => {
   const past = buildPastReadings(plan, resolveDisplayDate("?date=2026-07-21"));
   assert.equal(past.length, 201);

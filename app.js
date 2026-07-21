@@ -357,15 +357,16 @@ function updateInstallUi() {
     elements.installHint.textContent = "ホーム画面アプリとして起動しています。";
     return;
   }
-  elements.installButton.hidden = false;
-  elements.installHint.textContent = isIOS()
+  const ios = isIOS();
+  elements.installButton.hidden = ios;
+  elements.installHint.textContent = ios
     ? "iPhone／iPadではSafariで開き、共有メニューから「ホーム画面に追加」を選んでください。通知はホーム画面から起動後に設定できます。"
     : installPrompt ? "この端末へアプリをインストールできます。" : "ブラウザのメニューからアプリをインストールできます。";
 }
 
 async function promptInstall() {
   if (!installPrompt) {
-    updateInstallUi();
+    window.location.href = "./install.html";
     return;
   }
   await installPrompt.prompt();

@@ -1,9 +1,10 @@
 import { cacheAssetsIndividually, resolveNotificationUrl } from "./sw-utils.js?v=26";
 
-const CACHE_NAME = "seishotsudoku-pwa-v26-pages-push";
+const CACHE_NAME = "seishotsudoku-pwa-v27-install-guide";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
+  "./install.html",
   "./public-config.js?v=26",
   "./app.js?v=26",
   "./app-core.js?v=26",
