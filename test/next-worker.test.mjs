@@ -171,7 +171,7 @@ test("通知許可はボタン操作時だけ要求し、秘密値や個人メ�
   assert.doesNotMatch(`${html}\n${app}\n${publicConfig}\n${wrangler}`, /VAPID_PRIVATE_KEY\s*=/);
   assert.doesNotMatch(wrangler, /@gmail\.com/);
   assert.match(wrangler, /required = \["VAPID_PRIVATE_KEY", "VAPID_SUBJECT", "ADMIN_TOKEN"\]/);
-  assert.match(wrangler, /crons = \[\]/);
+  assert.match(wrangler, /crons = \["30 21 \* \* \*", "0 3 \* \* MON-SAT", "0 4 \* \* SUN"\]/);
   assert.match(app, /const ENABLE_PUSH = config\.ENABLE_PUSH === true && Boolean\(PUSH_API_BASE\) && Boolean\(VAPID_PUBLIC_KEY\)/);
   assert.match(app, /fetch\(`\$\{PUSH_API_BASE\}\/subscribe`/);
   assert.equal((app.match(/Notification\.requestPermission\(\)/g) ?? []).length, 1);

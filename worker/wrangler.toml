@@ -17,7 +17,7 @@ VAPID_PUBLIC_KEY = "BJbMeWhvfiAQp1zfosspPUo7nNf55iecHzMGR4ckS6rnSiYgaKJRW31AEypT
 required = ["VAPID_PRIVATE_KEY", "VAPID_SUBJECT", "ADMIN_TOKEN"]
 
 [triggers]
-crons = []
+crons = ["30 21 * * *", "0 3 * * MON-SAT", "0 4 * * SUN"]
 
 # VAPID_PRIVATE_KEY is intentionally absent. Register the newly generated
 # private key only with: wrangler secret put VAPID_PRIVATE_KEY
