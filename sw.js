@@ -1,6 +1,6 @@
 import { cacheAssetsIndividually, resolveNotificationUrl } from "./sw-utils.js?v=26";
 
-const CACHE_NAME = "seishotsudoku-pwa-v28-brand-refresh";
+const CACHE_NAME = "seishotsudoku-pwa-v29-brand-cache-bust";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -14,10 +14,10 @@ const PRECACHE_ASSETS = [
   "./data/announcements-2026.json",
   "./icons/favicon.ico",
   "./icons/favicon-32.png",
-  "./icons/icon-96.png",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/apple-touch-icon.png"
+  "./icons/icon-96.png?v=28",
+  "./icons/icon-192.png?v=28",
+  "./icons/icon-512.png?v=28",
+  "./icons/apple-touch-icon.png?v=28"
 ];
 
 self.addEventListener("install", (event) => {
@@ -72,8 +72,8 @@ self.addEventListener("push", (event) => {
   event.waitUntil(
     self.registration.showNotification(data.title || "Heaven Gates 聖書通読", {
       body: data.body || "今日のみことばを確認しましょう。",
-      icon: "./icons/icon-192.png",
-      badge: "./icons/icon-192.png",
+      icon: "./icons/icon-192.png?v=28",
+      badge: "./icons/icon-192.png?v=28",
       data: { url: data.url || "./" }
     })
   );
