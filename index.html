@@ -7,7 +7,8 @@
   <meta name="description" content="Heaven Gatesの年間聖書通読を支えるWebアプリ">
   <title>Heaven Gates 聖書通読</title>
   <link rel="manifest" href="./manifest.webmanifest">
-  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="icon" type="image/x-icon" href="./icons/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
   <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
   <style>
     :root {
@@ -54,6 +55,20 @@
       gap: 16px;
       align-items: flex-start;
       margin-bottom: 18px;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 52px;
+      height: 52px;
+      flex: 0 0 auto;
+      border-radius: 14px;
+      box-shadow: 0 7px 18px rgba(41, 58, 48, 0.16);
     }
 
     .brand-kicker {
@@ -203,9 +218,12 @@
 <body>
   <main class="app-shell">
     <header class="app-header">
-      <div>
-        <p class="brand-kicker">Heaven Gates</p>
-        <h1>聖書通読</h1>
+      <div class="brand-lockup">
+        <img class="brand-logo" src="./icons/icon-192.png" alt="">
+        <div>
+          <p class="brand-kicker">Heaven Gates</p>
+          <h1>聖書通読</h1>
+        </div>
       </div>
       <div class="header-actions">
         <button id="btnInstall" class="small-button" type="button">アプリをインストール</button>

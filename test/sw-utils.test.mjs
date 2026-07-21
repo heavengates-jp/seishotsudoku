@@ -75,16 +75,18 @@ test("Pages専用Push設定は対象ホストだけで有効になる", async ()
   assert.match(app, /if \(!ENABLE_REMOTE_API\) return/);
 });
 
-test("v27でインストール手順をprecacheし、activationで旧キャッシュを削除する", async () => {
+test("v28で新ブランド画像をprecacheし、activationで旧キャッシュを削除する", async () => {
   const { readFile } = await import("node:fs/promises");
   const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
   const worker = await readFile(new URL("../sw.js", import.meta.url), "utf8");
   assert.match(html, /\.\/public-config\.js\?v=26/);
   assert.match(html, /\.\/app\.js\?v=26/);
-  assert.match(worker, /seishotsudoku-pwa-v27-install-guide/);
+  assert.match(worker, /seishotsudoku-pwa-v28-brand-refresh/);
   assert.match(worker, /\.\/install\.html/);
   assert.match(worker, /\.\/public-config\.js\?v=26/);
   assert.match(worker, /\.\/app-core\.js\?v=26/);
+  assert.match(worker, /\.\/icons\/favicon-32\.png/);
+  assert.match(worker, /\.\/icons\/icon-96\.png/);
   assert.match(worker, /keys\.filter\(\(key\) => key !== CACHE_NAME\)/);
   assert.doesNotMatch(worker, /seishotsudoku-pwa-v25-next-push-ui/);
 });

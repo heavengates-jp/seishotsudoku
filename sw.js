@@ -1,6 +1,6 @@
 import { cacheAssetsIndividually, resolveNotificationUrl } from "./sw-utils.js?v=26";
 
-const CACHE_NAME = "seishotsudoku-pwa-v27-install-guide";
+const CACHE_NAME = "seishotsudoku-pwa-v28-brand-refresh";
 const PRECACHE_ASSETS = [
   "./",
   "./index.html",
@@ -12,6 +12,9 @@ const PRECACHE_ASSETS = [
   "./manifest.webmanifest",
   "./data/readings-plan.json",
   "./data/announcements-2026.json",
+  "./icons/favicon.ico",
+  "./icons/favicon-32.png",
+  "./icons/icon-96.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/apple-touch-icon.png"
