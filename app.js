@@ -10,9 +10,10 @@ import {
 
 const config = window.__CONFIG__ ?? {};
 const API_BASE = String(config.WORKER_ORIGIN ?? "").replace(/\/+$/, "") || location.origin;
+const PUSH_API_BASE = String(config.PUSH_WORKER_ORIGIN ?? "").replace(/\/+$/, "");
 const VAPID_PUBLIC_KEY = config.VAPID_PUBLIC_KEY ?? "";
 const ENABLE_REMOTE_API = config.ENABLE_REMOTE_API === true;
-const ENABLE_PUSH = config.ENABLE_PUSH === true && ENABLE_REMOTE_API;
+const ENABLE_PUSH = config.ENABLE_PUSH === true && Boolean(PUSH_API_BASE) && Boolean(VAPID_PUBLIC_KEY);
 const displayDate = resolveDisplayDate(location.search);
 const readKey = `read:${displayDate.ymd}`;
 const likeKey = `like:${displayDate.ymd}`;
@@ -32,6 +33,8 @@ const elements = {
   installButton: document.querySelector("#btnInstall"),
   installHint: document.querySelector("#installHint"),
   pushButton: document.querySelector("#btnPush"),
+  pushSettings: document.querySelector("#pushSettings"),
+  pushName: document.querySelector("#pushName"),
   pushStatus: document.querySelector("#pushStatus"),
   commentStatus: document.querySelector("#commentStatus"),
   filterUnreadButton: document.querySelector("#btnFilterUnread"),
@@ -53,6 +56,7 @@ async function init() {
   bindControls();
   updateLocalButtons();
   updateInstallUi();
+  void refreshPushUi();
   registerServiceWorker().catch(() => {});
 
   try {
@@ -175,7 +179,7 @@ function bindControls() {
     updateLocalButtons();
     void syncLikeInBackground(displayDate.ymd, liked);
   });
-  elements.pushButton.addEventListener("click", enablePush);
+  elements.pushButton.addEventListener("click", togglePush);
   elements.installButton.addEventListener("click", promptInstall);
   elements.filterUnreadButton.addEventListener("click", () => setHistoryFilter("unread"));
   elements.filterAllButton.addEventListener("click", () => setHistoryFilter("all"));
@@ -342,8 +346,9 @@ function isIOS() {
 
 function updateInstallUi() {
   if (!ENABLE_PUSH) {
-    elements.pushButton.hidden = true;
-    elements.pushStatus.textContent = "Push通知は準備中です。";
+    elements.pushButton.disabled = true;
+    elements.pushSettings.hidden = true;
+    elements.pushStatus.textContent = "再構築版Push基盤の接続設定後に利用できます（準備中）。";
     elements.commentStatus.hidden = false;
     elements.commentStatus.textContent = "共有コメントは準備中です。";
   }
@@ -354,7 +359,7 @@ function updateInstallUi() {
   }
   elements.installButton.hidden = false;
   elements.installHint.textContent = isIOS()
-    ? "iPhone／iPadでは共有メニューから「ホーム画面に追加」を選んでください。"
+    ? "iPhone／iPadではSafariで開き、共有メニューから「ホーム画面に追加」を選んでください。通知はホーム画面から起動後に設定できます。"
     : installPrompt ? "この端末へアプリをインストールできます。" : "ブラウザのメニューからアプリをインストールできます。";
 }
 
@@ -369,37 +374,66 @@ async function promptInstall() {
   updateInstallUi();
 }
 
-async function enablePush() {
+async function refreshPushUi() {
   if (!ENABLE_PUSH) {
-    elements.pushStatus.textContent = "Push通知は準備中です。";
     return;
   }
   if (!("serviceWorker" in navigator) || !("PushManager" in window) || !("Notification" in window)) {
+    elements.pushButton.disabled = true;
+    elements.pushSettings.hidden = true;
     elements.pushStatus.textContent = "この環境は通知に対応していません。";
     return;
   }
-  if (!VAPID_PUBLIC_KEY) {
-    elements.pushStatus.textContent = "通知設定を確認できませんでした。";
+  elements.pushButton.disabled = false;
+  if (Notification.permission === "denied") {
+    elements.pushButton.disabled = true;
+    elements.pushStatus.textContent = "通知が拒否されています。再許可はブラウザのサイト設定から行ってください。";
+    return;
+  }
+  const registration = await navigator.serviceWorker.ready;
+  const subscription = await registration.pushManager.getSubscription();
+  elements.pushButton.textContent = subscription ? "通知をOFFにする" : "通知を受け取る";
+  elements.pushStatus.textContent = subscription ? "通知はONです。" : "通知はOFFです。ボタンを押した時だけ許可を確認します。";
+}
+
+async function togglePush() {
+  if (!ENABLE_PUSH) return;
+  if (Notification.permission === "denied") {
+    await refreshPushUi();
     return;
   }
   try {
-    const permission = await Notification.requestPermission();
-    if (permission !== "granted") {
-      elements.pushStatus.textContent = "通知は許可されませんでした。";
+    const registration = await navigator.serviceWorker.ready;
+    const existing = await registration.pushManager.getSubscription();
+    if (existing) {
+      await fetch(`${PUSH_API_BASE}/unsubscribe`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ endpoint: existing.endpoint }),
+      });
+      await existing.unsubscribe();
+      await refreshPushUi();
       return;
     }
-    const registration = await navigator.serviceWorker.ready;
-    const subscription = await registration.pushManager.getSubscription()
-      ?? await registration.pushManager.subscribe({
-        userVisibleOnly: true,
-        applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY),
-      });
-    await fetch(`${API_BASE}/subscribe`, {
+    const permission = Notification.permission === "granted" ? "granted" : await Notification.requestPermission();
+    if (permission !== "granted") {
+      await refreshPushUi();
+      return;
+    }
+    const subscription = await registration.pushManager.subscribe({
+      userVisibleOnly: true,
+      applicationServerKey: urlBase64ToUint8Array(VAPID_PUBLIC_KEY),
+    });
+    const response = await fetch(`${PUSH_API_BASE}/subscribe`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(subscription),
+      body: JSON.stringify({ ...subscription.toJSON(), name: elements.pushName.value.trim() || undefined }),
     });
-    elements.pushStatus.textContent = "通知を有効にしました。";
+    if (!response.ok) {
+      await subscription.unsubscribe();
+      throw new Error(`API ${response.status}`);
+    }
+    await refreshPushUi();
   } catch (error) {
     elements.pushStatus.textContent = `通知設定に失敗しました: ${error.message}`;
   }

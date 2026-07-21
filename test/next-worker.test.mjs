@@ -1,0 +1,152 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import test from "node:test";
+import readings from "../data/readings-plan.json" with { type: "json" };
+import announcements from "../data/announcements-2026.json" with { type: "json" };
+import { createWorker, getAllowedOrigin, validateSubscription } from "../worker/src/api.js";
+import { buildNotification, getScheduleSlot, SCHEDULE_KEYS } from "../worker/src/schedule.js";
+
+const PAGES_ORIGIN = "https://seishotsudoku-next.pages.dev";
+const validSubscription = {
+  endpoint: "https://push.example.test/subscription/123",
+  keys: {
+    p256dh: "A".repeat(65),
+    auth: "B".repeat(22),
+  },
+};
+
+function createMemoryRepository() {
+  const subscriptions = new Map();
+  const deliveries = new Set();
+  return {
+    subscriptions,
+    deliveries,
+    async checkRateLimit() { return true; },
+    async subscribe(value) { subscriptions.set(value.endpoint, { id: 1, ...value, active: true }); },
+    async unsubscribe(endpoint) {
+      const item = subscriptions.get(endpoint);
+      if (item) item.active = false;
+      return Boolean(item);
+    },
+    async listActiveSubscriptions() { return [...subscriptions.values()].filter((item) => item.active); },
+    async deactivate(id) {
+      const item = [...subscriptions.values()].find((value) => value.id === id);
+      if (item) item.active = false;
+    },
+    async claimDelivery(date, scheduleKey) {
+      const key = `${date}:${scheduleKey}`;
+      if (deliveries.has(key)) return false;
+      deliveries.add(key);
+      return true;
+    },
+    async completeDelivery(date, scheduleKey, counts) { this.lastDelivery = { date, scheduleKey, counts }; },
+  };
+}
+
+function createTestWorker(repository, pushSender = async () => ({ ok: true, status: 201 })) {
+  return createWorker({
+    plan: readings.plan,
+    announcements: announcements.announcements,
+    repositoryFactory: () => repository,
+    pushSender,
+  });
+}
+
+function apiRequest(path, body, origin = PAGES_ORIGIN) {
+  return new Request(`https://api.example.test${path}`, {
+    method: "POST",
+    headers: { Origin: origin, "Content-Type": "application/json", "CF-Connecting-IP": "192.0.2.1" },
+    body: JSON.stringify(body),
+  });
+}
+
+test("PRSはBible.comと独立した通常の外部リンクである", async () => {
+  const app = await readFile(new URL("../app.js", import.meta.url), "utf8");
+  assert.match(app, /createExternalLink\(link\.bibleUrl,[\s\S]*createExternalLink\(link\.prsUrl/);
+  assert.match(app, /anchor\.target = "_blank"/);
+  assert.match(app, /anchor\.rel = "noopener noreferrer"/);
+  assert.doesNotMatch(app, /window\.location\s*=.*prs|location\.href\s*=.*prs/i);
+});
+
+test("購読登録・解除とendpoint重複防止", async () => {
+  const repository = createMemoryRepository();
+  const worker = createTestWorker(repository);
+  let response = await worker.fetch(apiRequest("/subscribe", { ...validSubscription, name: "端末" }), { PAGES_ORIGIN });
+  assert.equal(response.status, 201);
+  response = await worker.fetch(apiRequest("/subscribe", validSubscription), { PAGES_ORIGIN });
+  assert.equal(response.status, 201);
+  assert.equal(repository.subscriptions.size, 1);
+  response = await worker.fetch(apiRequest("/unsubscribe", { endpoint: validSubscription.endpoint }), { PAGES_ORIGIN });
+  assert.equal(response.status, 200);
+  assert.equal(repository.subscriptions.get(validSubscription.endpoint).active, false);
+
+  const migration = await readFile(new URL("../worker/migrations/0001_push_subscriptions.sql", import.meta.url), "utf8");
+  assert.match(migration, /endpoint TEXT NOT NULL UNIQUE/);
+});
+
+test("許可以外のOriginをCORSで拒否しlocalhostは許可する", async () => {
+  const worker = createTestWorker(createMemoryRepository());
+  const rejected = await worker.fetch(apiRequest("/subscribe", validSubscription, "https://evil.example"), { PAGES_ORIGIN });
+  assert.equal(rejected.status, 403);
+  assert.equal(getAllowedOrigin("http://localhost:4173", PAGES_ORIGIN), "http://localhost:4173");
+  assert.equal(getAllowedOrigin("http://127.0.0.1:8787", PAGES_ORIGIN), "http://127.0.0.1:8787");
+});
+
+test("不正な購読入力を拒否する", async () => {
+  const worker = createTestWorker(createMemoryRepository());
+  const response = await worker.fetch(apiRequest("/subscribe", { endpoint: "http://unsafe.test", keys: {} }), { PAGES_ORIGIN });
+  assert.equal(response.status, 400);
+  assert.equal(validateSubscription({ ...validSubscription, keys: { p256dh: "bad", auth: "bad" } }), null);
+});
+
+test("VAPID秘密鍵を設定ファイルやフロントエンドへ含めない", async () => {
+  const files = ["../index.html", "../app.js", "../worker/wrangler.toml"];
+  for (const file of files) {
+    const source = await readFile(new URL(file, import.meta.url), "utf8");
+    assert.doesNotMatch(source, /VAPID_PRIVATE_KEY\s*=\s*["'][A-Za-z0-9_-]+/);
+  }
+  const wrangler = await readFile(new URL("../worker/wrangler.toml", import.meta.url), "utf8");
+  assert.match(wrangler, /wrangler secret put VAPID_PRIVATE_KEY/);
+});
+
+test("Asia/Tokyoの日付で当日の読書箇所と2026年案内を作る", () => {
+  const result = buildNotification(readings.plan, announcements.announcements, new Date("2026-07-20T15:30:00Z"));
+  assert.equal(result.date.ymd, "2026-07-21");
+  assert.match(result.payload.body, /ホセア8-14/);
+});
+
+test("毎日6:30、月〜土12:00、日曜13:00をJSTで判定する", () => {
+  assert.equal(getScheduleSlot(new Date("2026-07-20T21:30:00Z")), SCHEDULE_KEYS.MORNING);
+  assert.equal(getScheduleSlot(new Date("2026-07-20T03:00:00Z")), SCHEDULE_KEYS.NOON);
+  assert.equal(getScheduleSlot(new Date("2026-07-25T03:00:00Z")), SCHEDULE_KEYS.NOON);
+  assert.equal(getScheduleSlot(new Date("2026-07-26T04:00:00Z")), SCHEDULE_KEYS.SUNDAY);
+  assert.equal(getScheduleSlot(new Date("2026-07-26T03:00:00Z")), null);
+});
+
+test("配信履歴により同じ枠の二重配信を防ぐ", async () => {
+  const repository = createMemoryRepository();
+  await repository.subscribe({ id: 1, ...validSubscription, active: true });
+  let sends = 0;
+  const worker = createTestWorker(repository, async () => { sends += 1; return { ok: true, status: 201 }; });
+  const controller = { scheduledTime: Date.parse("2026-07-20T21:30:00Z") };
+  await worker.scheduled(controller, {});
+  await worker.scheduled(controller, {});
+  assert.equal(sends, 1);
+});
+
+test("404/410になった購読を無効化する", async () => {
+  const repository = createMemoryRepository();
+  await repository.subscribe({ id: 1, ...validSubscription, active: true });
+  const worker = createTestWorker(repository, async () => ({ ok: false, status: 410 }));
+  await worker.scheduled({ scheduledTime: Date.parse("2026-07-20T21:30:00Z") }, {});
+  assert.equal(repository.subscriptions.get(validSubscription.endpoint).active, false);
+});
+
+test("Cloudflare版は既存本番Workerへ通信せず、新Push設定が空なら要求しない", async () => {
+  const html = await readFile(new URL("../index.html", import.meta.url), "utf8");
+  const app = await readFile(new URL("../app.js", import.meta.url), "utf8");
+  assert.match(html, /PUSH_WORKER_ORIGIN: isolatedPreview \? ""/);
+  assert.match(html, /VAPID_PUBLIC_KEY: isolatedPreview \? ""/);
+  assert.match(app, /const ENABLE_PUSH = config\.ENABLE_PUSH === true && Boolean\(PUSH_API_BASE\) && Boolean\(VAPID_PUBLIC_KEY\)/);
+  assert.match(app, /fetch\(`\$\{PUSH_API_BASE\}\/subscribe`/);
+});

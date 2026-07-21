@@ -171,6 +171,9 @@
     .settings-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
     .settings-card h2 { margin-top: 0; font-size: 1rem; }
     .hint { margin-top: 10px; }
+    .push-settings { width: 100%; margin-top: 14px; }
+    .push-settings label { display: block; margin-bottom: 5px; color: var(--muted); font-size: 0.86rem; }
+    .push-settings input { width: min(100%, 28rem); min-height: 44px; border: 1px solid var(--border); border-radius: 12px; padding: 9px 12px; font: inherit; }
 
     .history-header { display: flex; justify-content: space-between; gap: 16px; align-items: center; }
     .history-header h2 { margin: 0; font-size: 1.05rem; }
@@ -244,6 +247,10 @@
       <h2 id="deviceTitle">この端末で使う</h2>
       <div class="settings-row">
         <p id="installHint" class="hint"></p>
+        <div id="pushSettings" class="push-settings">
+          <label for="pushName">通知設定の名前（任意）</label>
+          <input id="pushName" type="text" maxlength="80" autocomplete="nickname" placeholder="例：自分のiPhone">
+        </div>
         <p id="pushStatus" class="hint" aria-live="polite"></p>
         <p id="commentStatus" class="hint" aria-live="polite" hidden></p>
       </div>
@@ -257,12 +264,13 @@
     window.__CONFIG__ = {
       APP_ENV: isolatedPreview ? "cloudflare-preview" : "github-pages",
       ENABLE_REMOTE_API: !isolatedPreview,
-      ENABLE_PUSH: !isolatedPreview,
+      ENABLE_PUSH: true,
       ENABLE_SHARED_COMMENTS: false,
       WORKER_ORIGIN: "https://seishotsudoku-push.teruntyo.workers.dev",
-      VAPID_PUBLIC_KEY: "BP51V69QOr3LWj2YhzcVO05ojPb9R_VRiMcNciBxPkOXbBtsYZMuJOxgrpVcr755ixYsWK5hVDJLXSgYpTWfM_I"
+      PUSH_WORKER_ORIGIN: isolatedPreview ? "" : "https://seishotsudoku-push.teruntyo.workers.dev",
+      VAPID_PUBLIC_KEY: isolatedPreview ? "" : "BP51V69QOr3LWj2YhzcVO05ojPb9R_VRiMcNciBxPkOXbBtsYZMuJOxgrpVcr755ixYsWK5hVDJLXSgYpTWfM_I"
     };
   </script>
-  <script type="module" src="./app.js?v=24"></script>
+  <script type="module" src="./app.js?v=25"></script>
 </body>
 </html>

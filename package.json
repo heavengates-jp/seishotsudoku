@@ -5,9 +5,14 @@
   "type": "module",
   "scripts": {
     "import:readings": "node scripts/import-readings.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "worker:check": "wrangler deploy --dry-run --config worker/wrangler.toml"
   },
   "dependencies": {
+    "@block65/webcrypto-web-push": "^1.0.2",
     "read-excel-file": "9.3.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.112.0"
   }
 }

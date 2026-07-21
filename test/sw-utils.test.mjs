@@ -49,7 +49,8 @@ test("Cloudflare隔離設定は本番Worker書込を無効化する", async () =
   const app = await readFile(new URL("../app.js", import.meta.url), "utf8");
   assert.match(html, /location\.hostname\.endsWith\("\.pages\.dev"\)/);
   assert.match(html, /ENABLE_REMOTE_API: !isolatedPreview/);
-  assert.match(html, /ENABLE_PUSH: !isolatedPreview/);
+  assert.match(html, /PUSH_WORKER_ORIGIN: isolatedPreview \? ""/);
+  assert.match(html, /VAPID_PUBLIC_KEY: isolatedPreview \? ""/);
   assert.match(app, /if \(ENABLE_REMOTE_API\) void loadWorkerInBackground\(\)/);
   assert.match(app, /if \(!ENABLE_REMOTE_API\) return/);
 });

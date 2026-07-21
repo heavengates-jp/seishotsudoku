@@ -1,0 +1,25 @@
+name = "seishotsudoku-next-api"
+main = "src/index.js"
+compatibility_date = "2026-07-21"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "seishotsudoku-next-db"
+database_id = "REPLACE_WITH_NEW_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+PAGES_ORIGIN = "https://seishotsudoku-next.pages.dev"
+VAPID_SUBJECT = "mailto:REPLACE_WITH_CONTACT_ADDRESS"
+VAPID_PUBLIC_KEY = "REPLACE_AFTER_NEW_KEY_GENERATION"
+
+[triggers]
+crons = [
+  "30 21 * * *",
+  "0 3 * * MON-SAT",
+  "0 4 * * SUN"
+]
+
+# VAPID_PRIVATE_KEY is intentionally absent. Register the newly generated
+# private key only with: wrangler secret put VAPID_PRIVATE_KEY
