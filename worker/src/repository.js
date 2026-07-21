@@ -3,8 +3,8 @@ const RATE_LIMIT_MAX_REQUESTS = 10;
 
 export function createD1Repository(db) {
   return {
-    async checkRateLimit(clientKey, nowMs = Date.now()) {
-      const windowStart = Math.floor(nowMs / 1000 / RATE_LIMIT_WINDOW_SECONDS) * RATE_LIMIT_WINDOW_SECONDS;
+    async checkRateLimit(clientKey, nowMs = Date.now(), maxRequests = RATE_LIMIT_MAX_REQUESTS, windowSeconds = RATE_LIMIT_WINDOW_SECONDS) {
+      const windowStart = Math.floor(nowMs / 1000 / windowSeconds) * windowSeconds;
       await db.prepare(`
         INSERT INTO api_rate_limits (client_key, window_start, request_count)
         VALUES (?, ?, 1)
@@ -14,7 +14,7 @@ export function createD1Repository(db) {
       const row = await db.prepare(`
         SELECT request_count FROM api_rate_limits WHERE client_key = ? AND window_start = ?
       `).bind(clientKey, windowStart).first();
-      return Number(row?.request_count ?? 0) <= RATE_LIMIT_MAX_REQUESTS;
+      return Number(row?.request_count ?? 0) <= maxRequests;
     },
 
     async subscribe(subscription) {
@@ -49,6 +49,14 @@ export function createD1Repository(db) {
         SELECT id, endpoint, p256dh, auth FROM push_subscriptions WHERE active = 1 ORDER BY id
       `).all();
       return result.results ?? [];
+    },
+
+    async getActiveSubscriptionById(id) {
+      return db.prepare(`
+        SELECT id, endpoint, p256dh, auth
+        FROM push_subscriptions
+        WHERE id = ? AND active = 1
+      `).bind(id).first();
     },
 
     async deactivate(id) {

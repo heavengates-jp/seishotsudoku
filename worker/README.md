@@ -8,7 +8,7 @@
 - D1: `seishotsudoku-next-db`
 - Pages許可Origin: `https://seishotsudoku-next.pages.dev`
 - D1 binding: `DB`
-- Secrets: `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`（Gitへ保存しない）
+- Secrets: `VAPID_PRIVATE_KEY`, `VAPID_SUBJECT`, `ADMIN_TOKEN`（Gitへ保存しない）
 - Variables: `VAPID_PUBLIC_KEY`, `PAGES_ORIGIN`
 
 ## デプロイ前に必要な設定

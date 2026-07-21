@@ -15,13 +15,18 @@ const validSubscription = {
   },
 };
 
-function createMemoryRepository() {
+function createMemoryRepository({ rateLimitResults = [] } = {}) {
   const subscriptions = new Map();
   const deliveries = new Set();
+  const rateLimitCalls = [];
   return {
     subscriptions,
     deliveries,
-    async checkRateLimit() { return true; },
+    rateLimitCalls,
+    async checkRateLimit(...args) {
+      rateLimitCalls.push(args);
+      return rateLimitResults.length ? rateLimitResults.shift() : true;
+    },
     async subscribe(value) { subscriptions.set(value.endpoint, { id: 1, ...value, active: true }); },
     async unsubscribe(endpoint) {
       const item = subscriptions.get(endpoint);
@@ -29,6 +34,9 @@ function createMemoryRepository() {
       return Boolean(item);
     },
     async listActiveSubscriptions() { return [...subscriptions.values()].filter((item) => item.active); },
+    async getActiveSubscriptionById(id) {
+      return [...subscriptions.values()].find((item) => item.id === id && item.active) ?? null;
+    },
     async deactivate(id) {
       const item = [...subscriptions.values()].find((value) => value.id === id);
       if (item) item.active = false;
@@ -57,6 +65,16 @@ function apiRequest(path, body, origin = PAGES_ORIGIN) {
     method: "POST",
     headers: { Origin: origin, "Content-Type": "application/json", "CF-Connecting-IP": "192.0.2.1" },
     body: JSON.stringify(body),
+  });
+}
+
+function adminRequest({ method = "POST", body = { subscriptionId: 1 }, token } = {}) {
+  const headers = { "Content-Type": "application/json", "CF-Connecting-IP": "192.0.2.10" };
+  if (token) headers.Authorization = `Bearer ${token}`;
+  return new Request("https://api.example.test/admin/test-push", {
+    method,
+    headers,
+    body: method === "GET" ? undefined : JSON.stringify(body),
   });
 }
 
@@ -152,11 +170,74 @@ test("通知許可はボタン操作時だけ要求し、秘密値や個人メ�
   assert.doesNotMatch(`${html}\n${app}\n${publicConfig}`, /seishotsudoku-push\.teruntyo\.workers\.dev/);
   assert.doesNotMatch(`${html}\n${app}\n${publicConfig}\n${wrangler}`, /VAPID_PRIVATE_KEY\s*=/);
   assert.doesNotMatch(wrangler, /@gmail\.com/);
-  assert.match(wrangler, /required = \["VAPID_PRIVATE_KEY", "VAPID_SUBJECT"\]/);
+  assert.match(wrangler, /required = \["VAPID_PRIVATE_KEY", "VAPID_SUBJECT", "ADMIN_TOKEN"\]/);
   assert.match(wrangler, /crons = \[\]/);
   assert.match(app, /const ENABLE_PUSH = config\.ENABLE_PUSH === true && Boolean\(PUSH_API_BASE\) && Boolean\(VAPID_PUBLIC_KEY\)/);
   assert.match(app, /fetch\(`\$\{PUSH_API_BASE\}\/subscribe`/);
   assert.equal((app.match(/Notification\.requestPermission\(\)/g) ?? []).length, 1);
   assert.match(app, /async function togglePush\(\)[\s\S]*Notification\.requestPermission\(\)/);
   assert.doesNotMatch(app.match(/async function init\(\)[\s\S]*?\n}/)?.[0] ?? "", /requestPermission/);
+});
+
+test("管理Token未設定、不正Token、GETによるテスト送信を拒否する", async () => {
+  const repository = createMemoryRepository();
+  const worker = createTestWorker(repository);
+  assert.equal((await worker.fetch(adminRequest(), {})).status, 404);
+  assert.equal((await worker.fetch(adminRequest({ token: "wrong-token" }), { ADMIN_TOKEN: "expected-token" })).status, 401);
+  assert.equal((await worker.fetch(adminRequest({ method: "GET", token: "expected-token" }), { ADMIN_TOKEN: "expected-token" })).status, 405);
+});
+
+test("指定されたactive購読1件だけへテスト通知を送信する", async () => {
+  const repository = createMemoryRepository();
+  repository.subscriptions.set("active-one", { id: 1, endpoint: "active-one", p256dh: "p", auth: "a", active: true });
+  repository.subscriptions.set("active-two", { id: 2, endpoint: "active-two", p256dh: "p", auth: "a", active: true });
+  repository.subscriptions.set("inactive", { id: 3, endpoint: "inactive", p256dh: "p", auth: "a", active: false });
+  const sent = [];
+  const worker = createTestWorker(repository, async (subscription, payload) => {
+    sent.push({ id: subscription.id, payload });
+    return { ok: true, status: 201 };
+  });
+  const response = await worker.fetch(adminRequest({ body: { subscriptionId: 2 }, token: "expected-token" }), { ADMIN_TOKEN: "expected-token" });
+  assert.equal(response.status, 200);
+  assert.deepEqual(sent.map((item) => item.id), [2]);
+  assert.deepEqual(sent[0].payload, {
+    title: "聖書通読 テスト通知",
+    body: "通知設定が完了しました。",
+    url: "./",
+  });
+  assert.equal(repository.deliveries.size, 0);
+  const result = await response.json();
+  assert.deepEqual(result, { ok: true, attempted: 1, delivered: 1, failed: 0 });
+  assert.doesNotMatch(JSON.stringify(result), /endpoint|p256dh|auth|expected-token/);
+});
+
+test("inactive購読を拒否し、一斉送信にならない", async () => {
+  const repository = createMemoryRepository();
+  repository.subscriptions.set("inactive", { id: 1, endpoint: "inactive", active: false });
+  let sends = 0;
+  const worker = createTestWorker(repository, async () => { sends += 1; return { ok: true, status: 201 }; });
+  const response = await worker.fetch(adminRequest({ token: "expected-token" }), { ADMIN_TOKEN: "expected-token" });
+  assert.equal(response.status, 404);
+  assert.equal(sends, 0);
+});
+
+test("管理テスト通知を10分に1回へレート制限する", async () => {
+  const repository = createMemoryRepository({ rateLimitResults: [false] });
+  repository.subscriptions.set("active", { id: 1, endpoint: "active", active: true });
+  const worker = createTestWorker(repository);
+  const response = await worker.fetch(adminRequest({ token: "expected-token" }), { ADMIN_TOKEN: "expected-token" });
+  assert.equal(response.status, 429);
+  assert.equal(repository.rateLimitCalls.length, 1);
+  assert.equal(repository.rateLimitCalls[0][2], 1);
+  assert.equal(repository.rateLimitCalls[0][3], 600);
+});
+
+test("テスト通知の404/410は対象購読だけを無効化する", async () => {
+  const repository = createMemoryRepository();
+  repository.subscriptions.set("active", { id: 1, endpoint: "active", active: true });
+  const worker = createTestWorker(repository, async () => ({ ok: false, status: 410 }));
+  const response = await worker.fetch(adminRequest({ token: "expected-token" }), { ADMIN_TOKEN: "expected-token" });
+  assert.equal(response.status, 502);
+  assert.equal(repository.subscriptions.get("active").active, false);
+  assert.deepEqual(await response.json(), { ok: false, attempted: 1, delivered: 0, failed: 1 });
 });

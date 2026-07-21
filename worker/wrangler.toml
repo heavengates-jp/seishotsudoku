@@ -14,7 +14,7 @@ PAGES_ORIGIN = "https://seishotsudoku-next.pages.dev"
 VAPID_PUBLIC_KEY = "BJbMeWhvfiAQp1zfosspPUo7nNf55iecHzMGR4ckS6rnSiYgaKJRW31AEypTZAt1KIYu5snzUet1_Xm0PyxrV7g"
 
 [secrets]
-required = ["VAPID_PRIVATE_KEY", "VAPID_SUBJECT"]
+required = ["VAPID_PRIVATE_KEY", "VAPID_SUBJECT", "ADMIN_TOKEN"]
 
 [triggers]
 crons = []
