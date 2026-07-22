@@ -1,13 +1,18 @@
 {
-  "name": "聖書通読",
+  "id": "/seishotsudoku/",
+  "name": "Heaven Gates 聖書通読",
   "short_name": "聖書通読",
+  "description": "毎日の聖書通読を支えるHeaven GatesのWebアプリ",
+  "lang": "ja",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#ffffff",
+  "background_color": "#f3f1e9",
+  "theme_color": "#355f4a",
   "icons": [
-    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "./icons/icon-96.png?v=28", "sizes": "96x96", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-192.png?v=28", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png?v=28", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./icons/apple-touch-icon.png?v=28", "sizes": "180x180", "type": "image/png", "purpose": "any" }
   ]
 }

@@ -1,0 +1,5867 @@
+{
+  "timezone": "Asia/Tokyo",
+  "sourceVersion": "20260706",
+  "generatedAt": "2026-07-05T22:59:52.458Z",
+  "plan": [
+    {
+      "month": 1,
+      "day": 1,
+      "passage": "創世記1-3",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 2,
+      "passage": "創世記4-7",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 3,
+      "passage": "創世記8-11",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 4,
+      "passage": "ヨブ1-5",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 5,
+      "passage": "ヨブ6-9",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.6.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.6.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 6,
+      "passage": "ヨブ10-13",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.10.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 7,
+      "passage": "ヨブ14-16",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.14.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.14.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 8,
+      "passage": "ヨブ17-20",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.17.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.17.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.17.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 9,
+      "passage": "ヨブ21-23",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.21.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.21.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.21.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 10,
+      "passage": "ヨブ24-28",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.24.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.24.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.24.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 11,
+      "passage": "ヨブ29-31",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.29.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.29.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.29.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 12,
+      "passage": "ヨブ32-34",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.32.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.32.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.32.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 13,
+      "passage": "ヨブ35-37",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.35.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.35.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.35.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 14,
+      "passage": "ヨブ38-39",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.38.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.38.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.38.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 15,
+      "passage": "ヨブ40-42",
+      "urls": [
+        "https://www.bible.com/bible/83/JOB.40.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOB.40.JCB",
+          "prsUrl": "https://prs.app/ja/bible/job.40.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 16,
+      "passage": "創世記12-15",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.12.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.12.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 17,
+      "passage": "創世記16-18",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 18,
+      "passage": "創世記19-21",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.19.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 19,
+      "passage": "創世記22-24",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.22.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.22.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 20,
+      "passage": "創世記25-26",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.25.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.25.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.25.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 21,
+      "passage": "創世記27-29",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.27.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.27.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.27.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 22,
+      "passage": "創世記30-31",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.30.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.30.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.30.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 23,
+      "passage": "創世記32-34",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.32.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.32.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.32.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 24,
+      "passage": "創世記35-37",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.35.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.35.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.35.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 25,
+      "passage": "創世記38-40",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.38.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.38.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.38.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 26,
+      "passage": "創世記41-42",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.41.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.41.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.41.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 27,
+      "passage": "創世記43-45",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.43.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.43.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.43.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 28,
+      "passage": "創世記46-47",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.46.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.46.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.46.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 29,
+      "passage": "創世記48-50",
+      "urls": [
+        "https://www.bible.com/bible/83/GEN.48.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GEN.48.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gen.48.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 30,
+      "passage": "出エジプト1-3",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 1,
+      "day": 31,
+      "passage": "出エジプト4-6",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 1,
+      "passage": "出エジプト7-9",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 2,
+      "passage": "出エジプト10-12",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.10.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 3,
+      "passage": "出エジプト13-15",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 4,
+      "passage": "出エジプト16-18",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 5,
+      "passage": "出エジプト19-21",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.19.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 6,
+      "passage": "出エジプト22-24",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.22.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.22.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 7,
+      "passage": "出エジプト25-27",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.25.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.25.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.25.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 8,
+      "passage": "出エジプト28-29",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.28.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.28.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.28.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 9,
+      "passage": "出エジプト30-32",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.30.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.30.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.30.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 10,
+      "passage": "出エジプト33-35",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.33.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.33.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.33.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 11,
+      "passage": "出エジプト36-38",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.36.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.36.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.36.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 12,
+      "passage": "出エジプト39-40",
+      "urls": [
+        "https://www.bible.com/bible/83/EXO.39.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EXO.39.JCB",
+          "prsUrl": "https://prs.app/ja/bible/exo.39.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 13,
+      "passage": "レビ1-4",
+      "urls": [
+        "https://www.bible.com/bible/83/LEV.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LEV.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lev.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 14,
+      "passage": "レビ5-7",
+      "urls": [
+        "https://www.bible.com/bible/83/LEV.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LEV.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lev.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 15,
+      "passage": "レビ8-10",
+      "urls": [
+        "https://www.bible.com/bible/83/LEV.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LEV.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lev.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 16,
+      "passage": "レビ11-13",
+      "urls": [
+        "https://www.bible.com/bible/83/LEV.11.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LEV.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lev.11.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 17,
+      "passage": "レビ14-15",
+      "urls": [
+        "https://www.bible.com/bible/83/LEV.14.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LEV.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lev.14.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 18,
+      "passage": "レビ16-18",
+      "urls": [
+        "https://www.bible.com/bible/83/LEV.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LEV.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lev.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 19,
+      "passage": "レビ19-21",
+      "urls": [
+        "https://www.bible.com/bible/83/LEV.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LEV.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lev.19.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 20,
+      "passage": "レビ22-23",
+      "urls": [
+        "https://www.bible.com/bible/83/LEV.22.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LEV.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lev.22.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 21,
+      "passage": "レビ24-25",
+      "urls": [
+        "https://www.bible.com/bible/83/LEV.24.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LEV.24.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lev.24.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 22,
+      "passage": "レビ26-27",
+      "urls": [
+        "https://www.bible.com/bible/83/LEV.26.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LEV.26.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lev.26.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 23,
+      "passage": "民数記1-2",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 24,
+      "passage": "民数記3-4",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.3.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.3.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.3.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 25,
+      "passage": "民数記5-6",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 26,
+      "passage": "民数記7",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 27,
+      "passage": "民数記8-10",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 2,
+      "day": 28,
+      "passage": "民数記11-13",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.11.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.11.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 1,
+      "passage": "民数記14-15 詩篇90",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.14.JCB",
+        "https://www.bible.com/bible/83/PSA.90.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.14.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/PSA.90.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.90.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 2,
+      "passage": "民数記16-17",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 3,
+      "passage": "民数記18-20",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 4,
+      "passage": "民数記21-22",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.21.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.21.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.21.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 5,
+      "passage": "民数記23-25",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.23.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.23.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.23.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 6,
+      "passage": "民数記26-27",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.26.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.26.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.26.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 7,
+      "passage": "民数記28-30",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.28.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.28.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.28.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 8,
+      "passage": "民数記31-32",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.31.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.31.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.31.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 9,
+      "passage": "民数記33-34",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.33.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.33.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.33.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 10,
+      "passage": "民数記35-36",
+      "urls": [
+        "https://www.bible.com/bible/83/NUM.35.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NUM.35.JCB",
+          "prsUrl": "https://prs.app/ja/bible/num.35.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 11,
+      "passage": "申命記1-2",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 12,
+      "passage": "申命記3-4",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.3.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.3.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.3.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 13,
+      "passage": "申命記5-7",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 14,
+      "passage": "申命記8-10",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 15,
+      "passage": "申命記11-13",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.11.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.11.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 16,
+      "passage": "申命記14-16",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.14.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.14.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 17,
+      "passage": "申命記17-20",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.17.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.17.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.17.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 18,
+      "passage": "申命記21-23",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.21.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.21.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.21.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 19,
+      "passage": "申命記24-27",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.24.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.24.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.24.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 20,
+      "passage": "申命記28-29",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.28.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.28.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.28.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 21,
+      "passage": "申命記30-31",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.30.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.30.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.30.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 22,
+      "passage": "申命記32-34 詩篇91",
+      "urls": [
+        "https://www.bible.com/bible/83/DEU.32.JCB",
+        "https://www.bible.com/bible/83/PSA.91.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DEU.32.JCB",
+          "prsUrl": "https://prs.app/ja/bible/deu.32.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/PSA.91.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.91.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 23,
+      "passage": "ヨシュア1-4",
+      "urls": [
+        "https://www.bible.com/bible/83/JOS.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOS.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jos.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 24,
+      "passage": "ヨシュア5-8",
+      "urls": [
+        "https://www.bible.com/bible/83/JOS.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOS.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jos.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 25,
+      "passage": "ヨシュア9-11",
+      "urls": [
+        "https://www.bible.com/bible/83/JOS.9.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOS.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jos.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 26,
+      "passage": "ヨシュア12-15",
+      "urls": [
+        "https://www.bible.com/bible/83/JOS.12.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOS.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jos.12.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 27,
+      "passage": "ヨシュア16-18",
+      "urls": [
+        "https://www.bible.com/bible/83/JOS.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOS.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jos.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 28,
+      "passage": "ヨシュア19-21",
+      "urls": [
+        "https://www.bible.com/bible/83/JOS.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOS.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jos.19.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 29,
+      "passage": "ヨシュア22-24",
+      "urls": [
+        "https://www.bible.com/bible/83/JOS.22.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOS.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jos.22.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 30,
+      "passage": "士師記1-2",
+      "urls": [
+        "https://www.bible.com/bible/83/JDG.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JDG.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jdg.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 3,
+      "day": 31,
+      "passage": "士師記3-5",
+      "urls": [
+        "https://www.bible.com/bible/83/JDG.3.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JDG.3.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jdg.3.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 1,
+      "passage": "士師記6-7",
+      "urls": [
+        "https://www.bible.com/bible/83/JDG.6.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JDG.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jdg.6.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 2,
+      "passage": "士師記8-9",
+      "urls": [
+        "https://www.bible.com/bible/83/JDG.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JDG.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jdg.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 3,
+      "passage": "士師記10-12",
+      "urls": [
+        "https://www.bible.com/bible/83/JDG.10.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JDG.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jdg.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 4,
+      "passage": "士師記13-15",
+      "urls": [
+        "https://www.bible.com/bible/83/JDG.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JDG.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jdg.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 5,
+      "passage": "士師記16-18",
+      "urls": [
+        "https://www.bible.com/bible/83/JDG.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JDG.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jdg.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 6,
+      "passage": "士師記19-21",
+      "urls": [
+        "https://www.bible.com/bible/83/JDG.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JDG.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jdg.19.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 7,
+      "passage": "ルツ",
+      "urls": [
+        "https://www.bible.com/bible/83/RUT.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/RUT.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/rut.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 8,
+      "passage": "Ⅰサムエル1-3",
+      "urls": [
+        "https://www.bible.com/bible/83/1SA.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1SA.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1sa.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 9,
+      "passage": "Ⅰサムエル4-8",
+      "urls": [
+        "https://www.bible.com/bible/83/1SA.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1SA.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1sa.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 10,
+      "passage": "Ⅰサムエル9-12",
+      "urls": [
+        "https://www.bible.com/bible/83/1SA.9.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1SA.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1sa.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 11,
+      "passage": "Ⅰサムエル13-14",
+      "urls": [
+        "https://www.bible.com/bible/83/1SA.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1SA.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1sa.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 12,
+      "passage": "Ⅰサムエル15-17",
+      "urls": [
+        "https://www.bible.com/bible/83/1SA.15.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1SA.15.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1sa.15.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 13,
+      "passage": "Ⅰサムエル18-20 詩篇11 詩篇59",
+      "urls": [
+        "https://www.bible.com/bible/83/1SA.18.JCB",
+        "https://www.bible.com/bible/83/PSA.11.JCB",
+        "https://www.bible.com/bible/83/PSA.59.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1SA.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1sa.18.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/PSA.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.11.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/PSA.59.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.59.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 14,
+      "passage": "Ⅰサムエル21-24",
+      "urls": [
+        "https://bible.com/bible/83/1sa.21.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1sa.21.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1sa.21.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 15,
+      "passage": "詩篇7 詩篇27 詩篇31 詩篇34 詩篇52",
+      "urls": [
+        "https://bible.com/bible/83/psa.7.JCB",
+        "https://bible.com/bible/83/psa.27.JCB",
+        "https://bible.com/bible/83/psa.31.JCB",
+        "https://bible.com/bible/83/psa.34.JCB",
+        "https://bible.com/bible/83/psa.52.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.7.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.27.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.27.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.31.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.31.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.34.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.34.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.52.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.52.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 16,
+      "passage": "詩篇56 詩篇120 詩篇140-142",
+      "urls": [
+        "https://bible.com/bible/83/psa.56.JCB",
+        "https://bible.com/bible/83/psa.120.JCB",
+        "https://bible.com/bible/83/psa.140.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.56.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.56.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.120.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.120.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.140.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.140.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 17,
+      "passage": "Ⅰサムエル25-27",
+      "urls": [
+        "https://bible.com/bible/83/1sa.25.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1sa.25.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1sa.25.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 18,
+      "passage": "詩篇17 詩篇35 詩篇54 詩篇63",
+      "urls": [
+        "https://bible.com/bible/83/psa.17.JCB",
+        "https://bible.com/bible/83/psa.35.JCB",
+        "https://bible.com/bible/83/psa.54.JCB",
+        "https://bible.com/bible/83/psa.63.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.17.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.17.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.35.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.35.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.54.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.54.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.63.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.63.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 19,
+      "passage": "Ⅰサムエル28-31 詩篇18",
+      "urls": [
+        "https://bible.com/bible/83/1sa.28.JCB",
+        "https://bible.com/bible/83/psa.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1sa.28.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1sa.28.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 20,
+      "passage": "詩篇121 詩篇123-125 詩篇128-130",
+      "urls": [
+        "https://bible.com/bible/83/psa.121.JCB",
+        "https://bible.com/bible/83/psa.123.JCB",
+        "https://bible.com/bible/83/psa.128.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.121.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.121.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.123.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.123.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.128.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.128.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 21,
+      "passage": "2サムエル1-4",
+      "urls": [
+        "https://bible.com/bible/83/2sa.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 22,
+      "passage": "詩篇6 詩篇8-10 詩篇14 詩篇16 詩篇19 詩篇21",
+      "urls": [
+        "https://bible.com/bible/83/psa.6.JCB",
+        "https://bible.com/bible/83/psa.8.JCB",
+        "https://bible.com/bible/83/psa.14.JCB",
+        "https://bible.com/bible/83/psa.16.JCB",
+        "https://bible.com/bible/83/psa.19.JCB",
+        "https://bible.com/bible/83/psa.21.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.6.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.8.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.14.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.16.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.19.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.21.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.21.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 23,
+      "passage": "Ⅰ歴代誌1-2",
+      "urls": [
+        "https://bible.com/bible/83/1ch.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 24,
+      "passage": "詩篇43-45 詩篇49 詩篇84-85 詩篇87",
+      "urls": [
+        "https://bible.com/bible/83/psa.43.JCB",
+        "https://bible.com/bible/83/psa.49.JCB",
+        "https://bible.com/bible/83/psa.84.JCB",
+        "https://bible.com/bible/83/psa.87.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.43.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.43.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.49.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.49.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.84.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.84.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.87.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.87.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 25,
+      "passage": "Ⅰ歴代誌3-5",
+      "urls": [
+        "https://bible.com/bible/83/1ch.3.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.3.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.3.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 26,
+      "passage": "詩篇73 詩篇77-78",
+      "urls": [
+        "https://bible.com/bible/83/psa.73.JCB",
+        "https://bible.com/bible/83/psa.77.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.73.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.73.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.77.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.77.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 27,
+      "passage": "Ⅰ歴代誌6",
+      "urls": [
+        "https://bible.com/bible/83/1ch.6.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.6.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 28,
+      "passage": "詩篇81 詩篇88 詩篇92-93",
+      "urls": [
+        "https://bible.com/bible/83/psa.81.JCB",
+        "https://bible.com/bible/83/psa.88.JCB",
+        "https://bible.com/bible/83/psa.92.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.81.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.81.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.88.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.88.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.92.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.92.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 29,
+      "passage": "Ⅰ歴代誌7-10",
+      "urls": [
+        "https://bible.com/bible/83/1ch.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 4,
+      "day": 30,
+      "passage": "詩篇102-104",
+      "urls": [
+        "https://bible.com/bible/83/psa.102.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.102.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.102.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 1,
+      "passage": "Ⅱサムエル5：1-10 Ⅰ歴代誌11-12",
+      "urls": [
+        "https://bible.com/bible/83/2sa.5.JCB",
+        "https://bible.com/bible/83/1ch.11.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.5.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.11.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 2,
+      "passage": "詩篇133",
+      "urls": [
+        "https://bible.com/bible/83/psa.133.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.133.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.133.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 3,
+      "passage": "詩篇106-107",
+      "urls": [
+        "https://bible.com/bible/83/psa.106.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.106.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.106.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 4,
+      "passage": "Ⅱサムエル5：11-25 Ⅱサムエル6 Ⅰ歴代誌13-16",
+      "urls": [
+        "https://bible.com/bible/83/2sa.5.11.JCB",
+        "https://bible.com/bible/83/1ch.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.5.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.5.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 5,
+      "passage": "詩篇1-2 詩篇15 詩篇22-24 詩篇47 詩篇68",
+      "urls": [
+        "https://bible.com/bible/83/psa.1.JCB",
+        "https://bible.com/bible/83/psa.15.JCB",
+        "https://bible.com/bible/83/psa.22.JCB",
+        "https://bible.com/bible/83/psa.47.JCB",
+        "https://bible.com/bible/83/psa.68.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.1.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.15.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.15.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.22.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.47.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.47.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.68.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.68.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 6,
+      "passage": "詩篇89 詩篇96 詩篇100-101 詩篇105 詩篇132",
+      "urls": [
+        "https://bible.com/bible/83/psa.89.JCB",
+        "https://bible.com/bible/83/psa.96.JCB",
+        "https://bible.com/bible/83/psa.100.JCB",
+        "https://bible.com/bible/83/psa.105.JCB",
+        "https://bible.com/bible/83/psa.132.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.89.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.89.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.96.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.96.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.100.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.100.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.105.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.105.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.132.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.132.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 7,
+      "passage": "Ⅱサムエル7 Ⅰ歴代誌17",
+      "urls": [
+        "https://bible.com/bible/83/2sa.7.JCB",
+        "https://bible.com/bible/83/1ch.17.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.7.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.17.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.17.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 8,
+      "passage": "詩篇25 詩篇29 詩篇33 詩篇36 詩篇39",
+      "urls": [
+        "https://bible.com/bible/83/psa.25.JCB",
+        "https://bible.com/bible/83/psa.29.JCB",
+        "https://bible.com/bible/83/psa.33.JCB",
+        "https://bible.com/bible/83/psa.36.JCB",
+        "https://bible.com/bible/83/psa.39.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.25.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.25.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.29.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.29.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.33.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.33.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.36.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.36.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.39.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.39.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 9,
+      "passage": "Ⅱサムエル8-9 Ⅰ歴代誌18",
+      "urls": [
+        "https://bible.com/bible/83/2sa.8.JCB",
+        "https://bible.com/bible/83/1ch.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.8.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 10,
+      "passage": "詩篇50 詩篇53 詩篇60 詩篇75",
+      "urls": [
+        "https://bible.com/bible/83/psa.50.JCB",
+        "https://bible.com/bible/83/psa.53.JCB",
+        "https://bible.com/bible/83/psa.60.JCB",
+        "https://bible.com/bible/83/psa.75.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.50.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.50.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.53.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.53.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.60.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.60.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.75.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.75.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 11,
+      "passage": "Ⅱサムエル10 Ⅰ歴代誌19 詩篇20",
+      "urls": [
+        "https://bible.com/bible/83/2sa.10.JCB",
+        "https://bible.com/bible/83/1ch.19.JCB",
+        "https://bible.com/bible/83/psa.20.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.10.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.19.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.20.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.20.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 12,
+      "passage": "詩篇65-67 詩篇69-70",
+      "urls": [
+        "https://bible.com/bible/83/psa.65.JCB",
+        "https://bible.com/bible/83/psa.69.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.65.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.65.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.69.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.69.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 13,
+      "passage": "Ⅱサムエル11-12 Ⅰ歴代誌20",
+      "urls": [
+        "https://bible.com/bible/83/2sa.11.JCB",
+        "https://bible.com/bible/83/1ch.20.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.11.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.20.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.20.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 14,
+      "passage": "詩篇32 詩篇51 詩篇86 詩篇122",
+      "urls": [
+        "https://bible.com/bible/83/psa.32.JCB",
+        "https://bible.com/bible/83/psa.51.JCB",
+        "https://bible.com/bible/83/psa.86.JCB",
+        "https://bible.com/bible/83/psa.122.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.32.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.32.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.51.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.51.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.86.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.86.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.122.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.122.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 15,
+      "passage": "Ⅱサムエル13-15",
+      "urls": [
+        "https://bible.com/bible/83/2sa.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 16,
+      "passage": "詩篇3-4 詩篇12-13 詩篇28 詩篇55",
+      "urls": [
+        "https://bible.com/bible/83/psa.3.JCB",
+        "https://bible.com/bible/83/psa.12.JCB",
+        "https://bible.com/bible/83/psa.28.JCB",
+        "https://bible.com/bible/83/psa.55.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.3.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.3.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.12.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.28.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.28.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.55.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.55.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 17,
+      "passage": "Ⅱサムエル16-18",
+      "urls": [
+        "https://bible.com/bible/83/2sa.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 18,
+      "passage": "詩篇26 詩篇40 詩篇58 詩篇61-62 詩篇64",
+      "urls": [
+        "https://bible.com/bible/83/psa.26.JCB",
+        "https://bible.com/bible/83/psa.40.JCB",
+        "https://bible.com/bible/83/psa.58.JCB",
+        "https://bible.com/bible/83/psa.61.JCB",
+        "https://bible.com/bible/83/psa.64.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.26.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.26.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.40.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.40.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.58.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.58.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.61.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.61.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.64.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.64.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 19,
+      "passage": "Ⅱサムエル19-21",
+      "urls": [
+        "https://bible.com/bible/83/2sa.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.19.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 20,
+      "passage": "詩篇5 詩篇38 詩篇41-42",
+      "urls": [
+        "https://bible.com/bible/83/psa.5.JCB",
+        "https://bible.com/bible/83/psa.38.JCB",
+        "https://bible.com/bible/83/psa.41.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.5.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.38.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.38.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.41.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.41.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 21,
+      "passage": "Ⅱサムエル22-23 詩篇57",
+      "urls": [
+        "https://bible.com/bible/83/2sa.22.JCB",
+        "https://bible.com/bible/83/psa.57.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.22.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.57.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.57.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 22,
+      "passage": "詩篇95 詩篇97-99",
+      "urls": [
+        "https://bible.com/bible/83/psa.95.JCB",
+        "https://bible.com/bible/83/psa.97.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.95.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.95.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.97.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.97.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 23,
+      "passage": "Ⅱサムエル24 Ⅰ歴代誌21-22 詩篇30",
+      "urls": [
+        "https://bible.com/bible/83/2sa.24.JCB",
+        "https://bible.com/bible/83/psa.30.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2sa.24.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2sa.24.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.30.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.30.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 24,
+      "passage": "詩篇108-110",
+      "urls": [
+        "https://bible.com/bible/83/psa.108.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.108.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.108.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 25,
+      "passage": "Ⅰ歴代誌23-25",
+      "urls": [
+        "https://bible.com/bible/83/1ch.23.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.23.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.23.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 26,
+      "passage": "詩篇131 詩篇138-139 詩篇143-145",
+      "urls": [
+        "https://bible.com/bible/83/psa.131.JCB",
+        "https://bible.com/bible/83/psa.138.JCB",
+        "https://bible.com/bible/83/psa.143.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.131.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.131.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.138.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.138.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.143.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.143.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 27,
+      "passage": "Ⅰ歴代誌26-29 詩篇127",
+      "urls": [
+        "https://bible.com/bible/83/1ch.26.JCB",
+        "https://bible.com/bible/83/psa.127.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ch.26.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ch.26.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.127.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.127.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 28,
+      "passage": "詩篇111-118",
+      "urls": [
+        "https://bible.com/bible/83/psa.111.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.111.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.111.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 29,
+      "passage": "Ⅰ列王記1-2 詩篇37 詩篇71 詩篇94",
+      "urls": [
+        "https://bible.com/bible/83/1ki.1.JCB",
+        "https://bible.com/bible/83/psa.37.JCB",
+        "https://bible.com/bible/83/psa.71.JCB",
+        "https://bible.com/bible/83/psa.94.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.1.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.37.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.37.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.71.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.71.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.94.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.94.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 30,
+      "passage": "詩篇119：1-88",
+      "urls": [
+        "https://bible.com/bible/83/psa.118.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.118.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.118.jdb"
+        }
+      ]
+    },
+    {
+      "month": 5,
+      "day": 31,
+      "passage": "Ⅰ列王記3-4 Ⅱ歴代誌1 詩篇72",
+      "urls": [
+        "https://bible.com/bible/83/1ki.3.JCB",
+        "https://bible.com/bible/83/2ch.1.JCB",
+        "https://bible.com/bible/83/psa.72.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.3.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.3.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.1.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.72.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.72.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 1,
+      "passage": "詩篇119：89-176",
+      "urls": [
+        "https://bible.com/bible/83/psa.119.89.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.119.89.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.119.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 2,
+      "passage": "雅歌",
+      "urls": [
+        "https://bible.com/bible/83/sng.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/sng.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/sng.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 3,
+      "passage": "箴言1-3",
+      "urls": [
+        "https://bible.com/bible/83/pro.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 4,
+      "passage": "箴言4-6",
+      "urls": [
+        "https://bible.com/bible/83/pro.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 5,
+      "passage": "箴言7-9",
+      "urls": [
+        "https://bible.com/bible/83/pro.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 6,
+      "passage": "箴言10-12",
+      "urls": [
+        "https://bible.com/bible/83/pro.10.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 7,
+      "passage": "箴言13-15",
+      "urls": [
+        "https://bible.com/bible/83/pro.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 8,
+      "passage": "箴言16-18",
+      "urls": [
+        "https://bible.com/bible/83/pro.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 9,
+      "passage": "箴言19-21",
+      "urls": [
+        "https://bible.com/bible/83/pro.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.19.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 10,
+      "passage": "箴言22-24",
+      "urls": [
+        "https://bible.com/bible/83/pro.22.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.22.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 11,
+      "passage": "Ⅰ列王記5-6 Ⅱ歴代誌2-3",
+      "urls": [
+        "https://bible.com/bible/83/1ki.5.JCB",
+        "https://bible.com/bible/83/2ch.2.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.5.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.2.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.2.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 12,
+      "passage": "Ⅰ列王記7 Ⅱ歴代誌4",
+      "urls": [
+        "https://bible.com/bible/83/1ki.7.JCB",
+        "https://bible.com/bible/83/2ch.2.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.7.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.2.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.2.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 13,
+      "passage": "Ⅰ列王記8 Ⅱ歴代誌5",
+      "urls": [
+        "https://bible.com/bible/83/1ki.8.JCB",
+        "https://bible.com/bible/83/2ch.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.8.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 14,
+      "passage": "Ⅱ歴代誌6-7 詩篇136",
+      "urls": [
+        "https://bible.com/bible/83/2ch.6.JCB",
+        "https://bible.com/bible/83/psa.136.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.6.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.136.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.136.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 15,
+      "passage": "詩篇134 詩篇146-150",
+      "urls": [
+        "https://bible.com/bible/83/psa.134.JCB",
+        "https://bible.com/bible/83/psa.146.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.134.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.134.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.146.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.146.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 16,
+      "passage": "Ⅰ列王記9 Ⅱ歴代誌8",
+      "urls": [
+        "https://bible.com/bible/83/1ki.9.JCB",
+        "https://bible.com/bible/83/2ch.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.9.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 17,
+      "passage": "箴言25-26",
+      "urls": [
+        "https://bible.com/bible/83/pro.25.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.25.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.25.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 18,
+      "passage": "箴言27-29",
+      "urls": [
+        "https://bible.com/bible/83/pro.27.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.27.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.27.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 19,
+      "passage": "伝道者1-6",
+      "urls": [
+        "https://bible.com/bible/83/ecc.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/ecc.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ecc.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 20,
+      "passage": "伝道者7-12",
+      "urls": [
+        "https://bible.com/bible/83/ecc.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/ecc.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ecc.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 21,
+      "passage": "Ⅰ列王記10-11 Ⅱ歴代誌9",
+      "urls": [
+        "https://bible.com/bible/83/1ki.10.JCB",
+        "https://bible.com/bible/83/2ch.9.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.10.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 22,
+      "passage": "箴言30-31",
+      "urls": [
+        "https://bible.com/bible/83/pro.30.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/pro.30.JCB",
+          "prsUrl": "https://prs.app/ja/bible/pro.30.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 23,
+      "passage": "Ⅰ列王記12-14",
+      "urls": [
+        "https://bible.com/bible/83/1ki.12.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.12.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 24,
+      "passage": "Ⅱ歴代誌10-12",
+      "urls": [
+        "https://bible.com/bible/83/2ch.10.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 25,
+      "passage": "Ⅰ列王記15：1-24 Ⅱ歴代誌13-16",
+      "urls": [
+        "https://bible.com/bible/83/1ki.15.JCB",
+        "https://bible.com/bible/83/2ch.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.15.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.15.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 26,
+      "passage": "Ⅰ列王記15：25-34 Ⅰ列王記16 Ⅱ歴代誌17",
+      "urls": [
+        "https://bible.com/bible/83/1ki.15.25.JCB",
+        "https://bible.com/bible/83/2ch.17.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.15.25.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.15.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.17.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.17.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 27,
+      "passage": "Ⅰ列王記17-19",
+      "urls": [
+        "https://bible.com/bible/83/1ki.17.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.17.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.17.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 28,
+      "passage": "Ⅰ列王記20-21",
+      "urls": [
+        "https://bible.com/bible/83/1ki.20.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.20.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.20.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 29,
+      "passage": "Ⅰ列王記22 Ⅱ歴代誌18",
+      "urls": [
+        "https://bible.com/bible/83/1ki.22.JCB",
+        "https://bible.com/bible/83/2ch.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/1ki.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ki.22.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 6,
+      "day": 30,
+      "passage": "Ⅱ歴代誌19-23",
+      "urls": [
+        "https://bible.com/bible/83/2ch.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.19.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 1,
+      "passage": "オバデヤ 詩篇82-83",
+      "urls": [
+        "https://bible.com/bible/83/oba.1.JCB",
+        "https://bible.com/bible/83/psa.82.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/oba.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/oba.1.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.82.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.82.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 2,
+      "passage": "Ⅱ列王記1-4",
+      "urls": [
+        "https://bible.com/bible/83/2ki.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 3,
+      "passage": "Ⅱ列王記5-8",
+      "urls": [
+        "https://bible.com/bible/83/2ki.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 4,
+      "passage": "Ⅱ列王記9-11",
+      "urls": [
+        "https://bible.com/bible/83/2ki.9.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 5,
+      "passage": "Ⅱ列王記12-13 Ⅱ歴代誌24",
+      "urls": [
+        "https://bible.com/bible/83/2ki.12.JCB",
+        "https://bible.com/bible/83/2ch.24.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.12.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.24.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.24.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 6,
+      "passage": "Ⅱ列王記14 Ⅱ歴代誌25",
+      "urls": [
+        "https://bible.com/bible/83/2ki.14.JCB",
+        "https://bible.com/bible/83/2ch.25.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.14.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.25.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.25.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 7,
+      "passage": "ヨナ",
+      "urls": [
+        "https://bible.com/bible/83/jon.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/jon.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jon.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 8,
+      "passage": "Ⅱ列王記15 Ⅱ歴代誌26",
+      "urls": [
+        "https://bible.com/bible/83/2ki.15.JCB",
+        "https://bible.com/bible/83/2ch.26.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.15.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.15.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.26.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.26.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 9,
+      "passage": "イザヤ1-4",
+      "urls": [
+        "https://bible.com/bible/83/isa.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 10,
+      "passage": "イザヤ5-8",
+      "urls": [
+        "https://bible.com/bible/83/isa.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 11,
+      "passage": "アモス1-5",
+      "urls": [
+        "https://bible.com/bible/83/amo.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/amo.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/amo.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 12,
+      "passage": "アモス6-9",
+      "urls": [
+        "https://bible.com/bible/83/amo.6.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/amo.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/amo.6.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 13,
+      "passage": "Ⅱ歴代誌27 イザヤ9-12",
+      "urls": [
+        "https://bible.com/bible/83/2ch.27.JCB",
+        "https://bible.com/bible/83/isa.9.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.27.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.27.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 14,
+      "passage": "ミカ",
+      "urls": [
+        "https://www.bible.com/bible/83/MIC.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MIC.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mic.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 15,
+      "passage": "Ⅱ歴代誌28 Ⅱ列王記16-17",
+      "urls": [
+        "https://bible.com/bible/83/2ch.27.JCB",
+        "https://bible.com/bible/83/2ki.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.27.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.27.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 16,
+      "passage": "イザヤ13-17",
+      "urls": [
+        "https://bible.com/bible/83/isa.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 17,
+      "passage": "イザヤ18-22",
+      "urls": [
+        "https://bible.com/bible/83/isa.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 18,
+      "passage": "イザヤ23-27",
+      "urls": [
+        "https://bible.com/bible/83/isa.23.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.23.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.23.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 19,
+      "passage": "Ⅱ列王記18：1-8 Ⅱ歴代誌29-31 詩篇48",
+      "urls": [
+        "https://bible.com/bible/83/2ki.18.JCB",
+        "https://bible.com/bible/83/2ch.29.JCB",
+        "https://bible.com/bible/83/psa.48.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.18.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.29.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.29.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.48.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.48.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 20,
+      "passage": "ホセア1-7",
+      "urls": [
+        "https://www.bible.com/bible/83/HOS.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/HOS.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/hos.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 21,
+      "passage": "ホセア8-14",
+      "urls": [
+        "https://www.bible.com/bible/83/HOS.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/HOS.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/hos.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 22,
+      "passage": "イザヤ28-30",
+      "urls": [
+        "https://bible.com/bible/83/isa.28.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.28.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.28.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 23,
+      "passage": "イザヤ31-34",
+      "urls": [
+        "https://bible.com/bible/83/isa.31.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.31.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.31.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 24,
+      "passage": "イザヤ35-36",
+      "urls": [
+        "https://bible.com/bible/83/isa.35.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.35.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.35.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 25,
+      "passage": "イザヤ37-39 詩篇76",
+      "urls": [
+        "https://bible.com/bible/83/isa.37.JCB",
+        "https://bible.com/bible/83/psa.76.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.37.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.37.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.76.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.76.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 26,
+      "passage": "イザヤ40-43",
+      "urls": [
+        "https://bible.com/bible/83/isa.40.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.40.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.40.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 27,
+      "passage": "イザヤ44-48",
+      "urls": [
+        "https://bible.com/bible/83/isa.44.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.44.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.44.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 28,
+      "passage": "Ⅱ列王記18：9-37 Ⅱ列王記19 詩篇46 詩篇80 詩篇135",
+      "urls": [
+        "https://bible.com/bible/83/2ki.18.9.JCB",
+        "https://bible.com/bible/83/2ki.19.JCB",
+        "https://bible.com/bible/83/psa.46.JCB",
+        "https://bible.com/bible/83/psa.80.JCB",
+        "https://bible.com/bible/83/psa.135.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.18.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.18.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.19.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.46.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.46.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.80.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.80.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.135.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.135.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 29,
+      "passage": "イザヤ49-53",
+      "urls": [
+        "https://bible.com/bible/83/isa.49.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.49.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.49.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 30,
+      "passage": "イザヤ54-58",
+      "urls": [
+        "https://bible.com/bible/83/isa.54.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.54.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.54.jdb"
+        }
+      ]
+    },
+    {
+      "month": 7,
+      "day": 31,
+      "passage": "イザヤ59-63",
+      "urls": [
+        "https://bible.com/bible/83/isa.59.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.59.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.59.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 1,
+      "passage": "イザヤ64-66",
+      "urls": [
+        "https://bible.com/bible/83/isa.64.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/isa.64.JCB",
+          "prsUrl": "https://prs.app/ja/bible/isa.64.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 2,
+      "passage": "Ⅱ列王記20-21",
+      "urls": [
+        "https://bible.com/bible/83/2ki.20.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.20.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.20.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 3,
+      "passage": "Ⅱ歴代誌32-33",
+      "urls": [
+        "https://bible.com/bible/83/2ch.32.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.32.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.32.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 4,
+      "passage": "ナホム",
+      "urls": [
+        "https://www.bible.com/bible/83/NAM.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NAM.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/nam.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 5,
+      "passage": "Ⅱ列王記22-23 Ⅱ歴代誌34-35",
+      "urls": [
+        "https://bible.com/bible/83/2ki.22.JCB",
+        "https://bible.com/bible/83/2ch.34.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.22.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.34.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.34.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 6,
+      "passage": "ゼパニヤ",
+      "urls": [
+        "https://www.bible.com/bible/83/ZEP.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ZEP.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/zep.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 7,
+      "passage": "エレミヤ1-3",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 8,
+      "passage": "エレミヤ4-6",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 9,
+      "passage": "エレミヤ7-9",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 10,
+      "passage": "エレミヤ10-13",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.10.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 11,
+      "passage": "エレミヤ14-17",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.14.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.14.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 12,
+      "passage": "エレミヤ18-22",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 13,
+      "passage": "エレミヤ23-25",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.23.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.23.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.23.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 14,
+      "passage": "エレミヤ26-29",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.26.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.26.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.26.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 15,
+      "passage": "エレミヤ30-31",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.30.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.30.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.30.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 16,
+      "passage": "エレミヤ32-34",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.32.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.32.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.32.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 17,
+      "passage": "エレミヤ35-37",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.35.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.35.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.35.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 18,
+      "passage": "エレミヤ38-40 詩篇74 詩篇79",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.38.JCB",
+        "https://bible.com/bible/83/psa.74.JCB",
+        "https://bible.com/bible/83/psa.79.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.38.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.38.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.74.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.74.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.79.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.79.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 19,
+      "passage": "Ⅱ列王記24-25 Ⅱ歴代誌36",
+      "urls": [
+        "https://bible.com/bible/83/2ki.24.JCB",
+        "https://bible.com/bible/83/2ch.36.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ki.24.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ki.24.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/2ch.36.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ch.36.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 20,
+      "passage": "ハバクク",
+      "urls": [
+        "https://www.bible.com/bible/83/HAB.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/HAB.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/hab.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 21,
+      "passage": "エレミヤ41-45",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.41.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.41.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.41.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 22,
+      "passage": "エレミヤ46-48",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.46.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.46.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.46.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 23,
+      "passage": "エレミヤ49-50",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.49.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.49.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.49.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 24,
+      "passage": "エレミヤ51-52",
+      "urls": [
+        "https://www.bible.com/bible/83/JER.51.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JER.51.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jer.51.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 25,
+      "passage": "哀歌1-2 哀歌3：1-36",
+      "urls": [
+        "https://www.bible.com/bible/83/LAM.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LAM.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lam.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 26,
+      "passage": "哀歌3：37-66 哀歌4-5",
+      "urls": [
+        "https://www.bible.com/bible/83/LAM.3.37.JCB",
+        "https://www.bible.com/bible/83/LAM.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LAM.3.37.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lam.3.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LAM.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/lam.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 27,
+      "passage": "エゼキエル1-4",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 28,
+      "passage": "エゼキエル5-8",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 29,
+      "passage": "エゼキエル9-12",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.9.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 30,
+      "passage": "エゼキエル13-15",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 8,
+      "day": 31,
+      "passage": "エゼキエル16-17",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 1,
+      "passage": "エゼキエル18-19",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 2,
+      "passage": "エゼキエル20-21",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.20.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.20.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.20.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 3,
+      "passage": "エゼキエル22-23",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.22.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.22.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 4,
+      "passage": "エゼキエル24-27",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.24.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.24.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.24.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 5,
+      "passage": "エゼキエル28-31",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.28.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.28.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.28.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 6,
+      "passage": "エゼキエル32-34",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.32.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.32.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.32.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 7,
+      "passage": "エゼキエル35-37",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.35.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.35.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.35.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 8,
+      "passage": "エゼキエル38-39",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.38.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.38.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.38.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 9,
+      "passage": "エゼキエル40-41",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.40.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.40.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.40.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 10,
+      "passage": "エゼキエル42-43",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.42.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.42.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.42.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 11,
+      "passage": "エゼキエル44-45",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.44.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.44.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.44.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 12,
+      "passage": "エゼキエル46-48",
+      "urls": [
+        "https://www.bible.com/bible/83/EZK.46.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZK.46.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezk.46.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 13,
+      "passage": "ヨエル",
+      "urls": [
+        "https://www.bible.com/bible/83/JOL.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JOL.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jol.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 14,
+      "passage": "ダニエル1-3",
+      "urls": [
+        "https://www.bible.com/bible/83/DAN.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DAN.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/dan.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 15,
+      "passage": "ダニエル4-6",
+      "urls": [
+        "https://www.bible.com/bible/83/DAN.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DAN.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/dan.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 16,
+      "passage": "ダニエル7-9",
+      "urls": [
+        "https://www.bible.com/bible/83/DAN.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DAN.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/dan.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 17,
+      "passage": "ダニエル10-12",
+      "urls": [
+        "https://www.bible.com/bible/83/DAN.10.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/DAN.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/dan.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 18,
+      "passage": "エズラ1-3",
+      "urls": [
+        "https://www.bible.com/bible/83/EZR.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZR.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezr.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 19,
+      "passage": "エズラ4-6 詩篇137",
+      "urls": [
+        "https://www.bible.com/bible/83/EZR.4.JCB",
+        "https://bible.com/bible/83/psa.137.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZR.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezr.4.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.137.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.137.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 20,
+      "passage": "ハガイ",
+      "urls": [
+        "https://www.bible.com/bible/83/HAG.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/HAG.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/hag.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 21,
+      "passage": "ゼカリヤ1-7",
+      "urls": [
+        "https://www.bible.com/bible/83/ZEC.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ZEC.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/zec.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 22,
+      "passage": "ゼカリヤ8-14",
+      "urls": [
+        "https://www.bible.com/bible/83/ZEC.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ZEC.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/zec.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 23,
+      "passage": "エステル1-5",
+      "urls": [
+        "https://www.bible.com/bible/83/EST.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EST.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/est.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 24,
+      "passage": "エステル6-10",
+      "urls": [
+        "https://www.bible.com/bible/83/EST.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EST.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/est.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 25,
+      "passage": "エズラ7-10",
+      "urls": [
+        "https://www.bible.com/bible/83/EZR.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EZR.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/ezr.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 26,
+      "passage": "ネヘミヤ1-5",
+      "urls": [
+        "https://www.bible.com/bible/83/NEH.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NEH.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/neh.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 27,
+      "passage": "ネヘミヤ6-7",
+      "urls": [
+        "https://www.bible.com/bible/83/NEH.6.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NEH.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/neh.6.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 28,
+      "passage": "ネヘミヤ8-10",
+      "urls": [
+        "https://www.bible.com/bible/83/NEH.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NEH.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/neh.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 29,
+      "passage": "ネヘミヤ11-13 詩篇126",
+      "urls": [
+        "https://www.bible.com/bible/83/NEH.11.JCB",
+        "https://bible.com/bible/83/psa.126.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/NEH.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/neh.11.jdb"
+        },
+        {
+          "bibleUrl": "https://bible.com/bible/83/psa.126.JCB",
+          "prsUrl": "https://prs.app/ja/bible/psa.126.jdb"
+        }
+      ]
+    },
+    {
+      "month": 9,
+      "day": 30,
+      "passage": "マラキ",
+      "urls": [
+        "https://www.bible.com/bible/83/MAL.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAL.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mal.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 1,
+      "passage": "ルカ1 ヨハネ1：1-14",
+      "urls": [
+        "https://www.bible.com/bible/83/LUK.1.JCB",
+        "https://www.bible.com/bible/83/JHN.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.1.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 2,
+      "passage": "マタイ1 ルカ2：1-38",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.1.JCB",
+        "https://www.bible.com/bible/83/LUK.2.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.1.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.2.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.2.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 3,
+      "passage": "マタイ2 ルカ2：39-52",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.2.JCB",
+        "https://www.bible.com/bible/83/LUK.2.39.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.2.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.2.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.2.39.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.2.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 4,
+      "passage": "マタイ3 マルコ1 ルカ3",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.3.JCB",
+        "https://www.bible.com/bible/83/MRK.1.JCB",
+        "https://www.bible.com/bible/83/LUK.3.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.3.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.3.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.1.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.3.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.3.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 5,
+      "passage": "マタイ4 ルカ4-5 ヨハネ1：15-51",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.4.JCB",
+        "https://www.bible.com/bible/83/LUK.4.JCB",
+        "https://www.bible.com/bible/83/JHN.1.15.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.4.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.4.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.1.15.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 6,
+      "passage": "ヨハネ2-4",
+      "urls": [
+        "https://www.bible.com/bible/83/JHN.2.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.2.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.2.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 7,
+      "passage": "マルコ2",
+      "urls": [
+        "https://www.bible.com/bible/83/MRK.2.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.2.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.2.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 8,
+      "passage": "ヨハネ5",
+      "urls": [
+        "https://www.bible.com/bible/83/JHN.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 9,
+      "passage": "マタイ12：1-21 マルコ3 ルカ6",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.12.JCB",
+        "https://www.bible.com/bible/83/MRK.3.JCB",
+        "https://www.bible.com/bible/83/LUK.6.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.12.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.3.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.3.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.6.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 10,
+      "passage": "マタイ5-7",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 11,
+      "passage": "マタイ8：1-13 ルカ7",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.8.JCB",
+        "https://www.bible.com/bible/83/LUK.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.8.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 12,
+      "passage": "マタイ11",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.11.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.11.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 13,
+      "passage": "マタイ12：22-50",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.12.22.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.12.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.12.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 14,
+      "passage": "マタイ13 ルカ8",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.13.JCB",
+        "https://www.bible.com/bible/83/LUK.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.13.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 15,
+      "passage": "マタイ8：14-34 マルコ4-5",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.8.14.JCB",
+        "https://www.bible.com/bible/83/MRK.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.8.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.8.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 16,
+      "passage": "マタイ9-10",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.9.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 17,
+      "passage": "マタイ14 マルコ6 ルカ9：1-17",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.14.JCB",
+        "https://www.bible.com/bible/83/MRK.6.JCB",
+        "https://www.bible.com/bible/83/LUK.9.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.14.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.6.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 18,
+      "passage": "ヨハネ6",
+      "urls": [
+        "https://www.bible.com/bible/83/JHN.6.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.6.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 19,
+      "passage": "マタイ15 マルコ7",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.15.JCB",
+        "https://www.bible.com/bible/83/MRK.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.15.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.15.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 20,
+      "passage": "マタイ16 マルコ8 ルカ9：18-27",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.16.JCB",
+        "https://www.bible.com/bible/83/MRK.8.JCB",
+        "https://www.bible.com/bible/83/LUK.9.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.16.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.8.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.9.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 21,
+      "passage": "マタイ17 マルコ9 ルカ9：28-62",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.17.JCB",
+        "https://www.bible.com/bible/83/MRK.9.JCB",
+        "https://www.bible.com/bible/83/LUK.9.28.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.17.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.17.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.9.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.9.28.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 22,
+      "passage": "マタイ18",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 23,
+      "passage": "ヨハネ7-8",
+      "urls": [
+        "https://www.bible.com/bible/83/JHN.7.JCB",
+        "https://www.bible.com/bible/83/JHN.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.7.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 24,
+      "passage": "ヨハネ9 ヨハネ10：1-21",
+      "urls": [
+        "https://www.bible.com/bible/83/JHN.9.JCB",
+        "https://www.bible.com/bible/83/JHN.10.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.9.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 25,
+      "passage": "ルカ10-11 ヨハネ10：22-42",
+      "urls": [
+        "https://www.bible.com/bible/83/LUK.10.JCB",
+        "https://www.bible.com/bible/83/LUK.11.JCB",
+        "https://www.bible.com/bible/83/JHN.10.22.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.10.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.11.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.10.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 26,
+      "passage": "ルカ12-13",
+      "urls": [
+        "https://www.bible.com/bible/83/LUK.12.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.12.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 27,
+      "passage": "ルカ14-15",
+      "urls": [
+        "https://www.bible.com/bible/83/LUK.14.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.14.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 28,
+      "passage": "ルカ16 ルカ17：1-10",
+      "urls": [
+        "https://www.bible.com/bible/83/LUK.16.JCB",
+        "https://www.bible.com/bible/83/LUK.17.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.16.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.17.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.17.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 29,
+      "passage": "ヨハネ11",
+      "urls": [
+        "https://www.bible.com/bible/83/JHN.11.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.11.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 30,
+      "passage": "ルカ17：11-37 ルカ18：1-14",
+      "urls": [
+        "https://www.bible.com/bible/83/LUK.17.11.JCB",
+        "https://www.bible.com/bible/83/LUK.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.17.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.17.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 10,
+      "day": 31,
+      "passage": "マタイ19 マルコ10",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.19.JCB",
+        "https://www.bible.com/bible/83/MRK.10.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.19.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 1,
+      "passage": "マタイ20-21",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.20.JCB",
+        "https://www.bible.com/bible/83/MAT.21.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.20.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.20.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.21.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.21.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 2,
+      "passage": "ルカ18：15-43 ルカ19",
+      "urls": [
+        "https://www.bible.com/bible/83/LUK.18.15.JCB",
+        "https://www.bible.com/bible/83/LUK.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.18.15.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.18.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.19.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 3,
+      "passage": "マルコ11 ヨハネ12",
+      "urls": [
+        "https://www.bible.com/bible/83/MRK.11.JCB",
+        "https://www.bible.com/bible/83/JHN.12.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.11.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.12.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 4,
+      "passage": "マタイ22 マルコ12",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.22.JCB",
+        "https://www.bible.com/bible/83/MRK.12.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.22.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.12.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 5,
+      "passage": "マタイ23 ルカ20-21",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.23.JCB",
+        "https://www.bible.com/bible/83/LUK.20.JCB",
+        "https://www.bible.com/bible/83/LUK.21.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.23.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.23.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.20.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.20.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.21.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.21.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 6,
+      "passage": "マルコ13",
+      "urls": [
+        "https://www.bible.com/bible/83/MRK.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 7,
+      "passage": "マタイ24",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.24.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.24.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.24.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 8,
+      "passage": "マタイ25",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.25.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.25.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.25.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 9,
+      "passage": "マタイ26 マルコ14",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.26.JCB",
+        "https://www.bible.com/bible/83/MRK.14.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.26.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.26.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.14.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 10,
+      "passage": "ルカ22 ヨハネ13",
+      "urls": [
+        "https://www.bible.com/bible/83/LUK.22.JCB",
+        "https://www.bible.com/bible/83/JHN.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.22.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.22.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 11,
+      "passage": "ヨハネ14-17",
+      "urls": [
+        "https://www.bible.com/bible/83/JHN.14.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.14.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 12,
+      "passage": "マタイ27 マルコ15",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.27.JCB",
+        "https://www.bible.com/bible/83/MRK.15.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.27.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.27.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.15.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.15.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 13,
+      "passage": "ルカ23 ヨハネ18-19",
+      "urls": [
+        "https://www.bible.com/bible/83/LUK.23.JCB",
+        "https://www.bible.com/bible/83/JHN.18.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.23.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.23.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.18.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 14,
+      "passage": "マタイ28 マルコ16",
+      "urls": [
+        "https://www.bible.com/bible/83/MAT.28.JCB",
+        "https://www.bible.com/bible/83/MRK.16.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MAT.28.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mat.28.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/MRK.16.JCB",
+          "prsUrl": "https://prs.app/ja/bible/mrk.16.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 15,
+      "passage": "ルカ24 ヨハネ20-21",
+      "urls": [
+        "https://www.bible.com/bible/83/LUK.24.JCB",
+        "https://www.bible.com/bible/83/JHN.20.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/LUK.24.JCB",
+          "prsUrl": "https://prs.app/ja/bible/luk.24.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JHN.20.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jhn.20.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 16,
+      "passage": "使徒1-3",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 17,
+      "passage": "使徒4-6",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 18,
+      "passage": "使徒7-8",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 19,
+      "passage": "使徒9-10",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.9.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 20,
+      "passage": "使徒11-12",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.11.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.11.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 21,
+      "passage": "使徒13-14",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.13.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.13.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 22,
+      "passage": "ヤコブ",
+      "urls": [
+        "https://www.bible.com/bible/83/JAS.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JAS.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jas.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 23,
+      "passage": "使徒15-16",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.15.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.15.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.15.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 24,
+      "passage": "ガラテヤ1-3",
+      "urls": [
+        "https://www.bible.com/bible/83/GAL.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GAL.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gal.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 25,
+      "passage": "ガラテヤ4-6",
+      "urls": [
+        "https://www.bible.com/bible/83/GAL.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/GAL.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/gal.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 26,
+      "passage": "使徒17 使徒18：1-18",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.17.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.17.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.17.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 27,
+      "passage": "Ⅰテサロニケ Ⅱテサロニケ",
+      "urls": [
+        "https://www.bible.com/bible/83/1TH.1.JCB",
+        "https://www.bible.com/bible/83/2TH.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1TH.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1th.1.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/2TH.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2th.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 28,
+      "passage": "使徒18：19-28 使徒19",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.18.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.18.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.18.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 29,
+      "passage": "Ⅰコリント1-4",
+      "urls": [
+        "https://www.bible.com/bible/83/1CO.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1CO.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1co.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 11,
+      "day": 30,
+      "passage": "Ⅰコリント5-8",
+      "urls": [
+        "https://www.bible.com/bible/83/1CO.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1CO.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1co.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 1,
+      "passage": "Ⅰコリント9-11",
+      "urls": [
+        "https://www.bible.com/bible/83/1CO.9.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1CO.9.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1co.9.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 2,
+      "passage": "Ⅰコリント12-14",
+      "urls": [
+        "https://www.bible.com/bible/83/1CO.12.JCB",
+        "https://www.bible.com/bible/83/1CO.13.JCB",
+        "https://www.bible.com/bible/83/1CO.14.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1CO.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1co.12.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1CO.13.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1co.13.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1CO.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1co.14.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 3,
+      "passage": "Ⅰコリント15-16",
+      "urls": [
+        "https://www.bible.com/bible/83/1CO.15.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1CO.15.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1co.15.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 4,
+      "passage": "Ⅱコリント1-4",
+      "urls": [
+        "https://www.bible.com/bible/83/2CO.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/2CO.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2co.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 5,
+      "passage": "Ⅱコリント5-9",
+      "urls": [
+        "https://www.bible.com/bible/83/2CO.5.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/2CO.5.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2co.5.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 6,
+      "passage": "Ⅱコリント10-13",
+      "urls": [
+        "https://www.bible.com/bible/83/2CO.10.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/2CO.10.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2co.10.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 7,
+      "passage": "使徒20：1-3 ローマ1-3",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.20.JCB",
+        "https://www.bible.com/bible/83/ROM.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.20.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.20.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ROM.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/rom.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 8,
+      "passage": "ローマ4-7",
+      "urls": [
+        "https://www.bible.com/bible/83/ROM.4.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ROM.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/rom.4.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 9,
+      "passage": "ローマ8-10",
+      "urls": [
+        "https://www.bible.com/bible/83/ROM.8.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ROM.8.JCB",
+          "prsUrl": "https://prs.app/ja/bible/rom.8.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 10,
+      "passage": "ローマ11-13",
+      "urls": [
+        "https://www.bible.com/bible/83/ROM.11.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ROM.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/rom.11.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 11,
+      "passage": "ローマ14-16",
+      "urls": [
+        "https://www.bible.com/bible/83/ROM.14.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ROM.14.JCB",
+          "prsUrl": "https://prs.app/ja/bible/rom.14.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 12,
+      "passage": "使徒20：4-38 使徒21-23",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.20.4.JCB",
+        "https://www.bible.com/bible/83/ACT.21.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.20.4.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.20.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.21.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.21.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 13,
+      "passage": "使徒24-26",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.24.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.24.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.24.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 14,
+      "passage": "使徒27-28",
+      "urls": [
+        "https://www.bible.com/bible/83/ACT.27.JCB",
+        "https://www.bible.com/bible/83/ACT.28.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.27.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.27.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/ACT.28.JCB",
+          "prsUrl": "https://prs.app/ja/bible/act.28.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 15,
+      "passage": "コロサイ ピレモン",
+      "urls": [
+        "https://www.bible.com/bible/83/COL.1.JCB",
+        "https://www.bible.com/bible/83/PHM.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/COL.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/col.1.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/PHM.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/phm.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 16,
+      "passage": "エペソ",
+      "urls": [
+        "https://www.bible.com/bible/83/EPH.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/EPH.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/eph.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 17,
+      "passage": "ピリピ",
+      "urls": [
+        "https://www.bible.com/bible/83/PHP.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/PHP.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/php.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 18,
+      "passage": "Ⅰテモテ",
+      "urls": [
+        "https://www.bible.com/bible/83/1TI.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1TI.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1ti.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 19,
+      "passage": "テトス",
+      "urls": [
+        "https://www.bible.com/bible/83/TIT.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/TIT.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/tit.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 20,
+      "passage": "Ⅰペテロ",
+      "urls": [
+        "https://www.bible.com/bible/83/1PE.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1PE.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1pe.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 21,
+      "passage": "へブル1-6",
+      "urls": [
+        "https://www.bible.com/bible/83/HEB.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/HEB.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/heb.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 22,
+      "passage": "へブル7-10",
+      "urls": [
+        "https://www.bible.com/bible/83/HEB.7.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/HEB.7.JCB",
+          "prsUrl": "https://prs.app/ja/bible/heb.7.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 23,
+      "passage": "へブル11-13",
+      "urls": [
+        "https://www.bible.com/bible/83/HEB.11.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/HEB.11.JCB",
+          "prsUrl": "https://prs.app/ja/bible/heb.11.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 24,
+      "passage": "Ⅱテモテ",
+      "urls": [
+        "https://www.bible.com/bible/83/2TI.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/2TI.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2ti.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 25,
+      "passage": "Ⅱペテロ ユダ",
+      "urls": [
+        "https://www.bible.com/bible/83/2PE.1.JCB",
+        "https://www.bible.com/bible/83/JUD.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/2PE.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2pe.1.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/JUD.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/jud.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 26,
+      "passage": "Ⅰヨハネ",
+      "urls": [
+        "https://www.bible.com/bible/83/1JN.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/1JN.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/1jn.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 27,
+      "passage": "Ⅱヨハネ Ⅲヨハネ",
+      "urls": [
+        "https://www.bible.com/bible/83/2JN.1.JCB",
+        "https://www.bible.com/bible/83/3JN.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/2JN.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/2jn.1.jdb"
+        },
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/3JN.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/3jn.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 28,
+      "passage": "黙示録1-5",
+      "urls": [
+        "https://www.bible.com/bible/83/REV.1.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/REV.1.JCB",
+          "prsUrl": "https://prs.app/ja/bible/rev.1.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 29,
+      "passage": "黙示録6-11",
+      "urls": [
+        "https://www.bible.com/bible/83/REV.6.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/REV.6.JCB",
+          "prsUrl": "https://prs.app/ja/bible/rev.6.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 30,
+      "passage": "黙示録12-18",
+      "urls": [
+        "https://www.bible.com/bible/83/REV.12.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/REV.12.JCB",
+          "prsUrl": "https://prs.app/ja/bible/rev.12.jdb"
+        }
+      ]
+    },
+    {
+      "month": 12,
+      "day": 31,
+      "passage": "黙示録19-22",
+      "urls": [
+        "https://www.bible.com/bible/83/REV.19.JCB"
+      ],
+      "links": [
+        {
+          "bibleUrl": "https://www.bible.com/bible/83/REV.19.JCB",
+          "prsUrl": "https://prs.app/ja/bible/rev.19.jdb"
+        }
+      ]
+    }
+  ]
+}
